@@ -1,24 +1,76 @@
 ---
 title: "Personvernerklæring"
-date: "2026-07-20"
+date: "2026-12-29"
 ---
 
-## Personvernerklæring for OS PDA
+## Kort oppsummert
 
-Denne personvernerklæringen forklarer hvordan informasjon samles inn og brukes når du besøker nettsiden [www.ospda.com](https://www.ospda.com). Dette er en personlig, ikke-kommersiell nettside, og formålet er ikke å samle inn personopplysninger, men å dele erfaringer og verktøy.
+Du skal kunne lese på **Operativsystem PDA (ospda.com)** i fred og ro, uten å bli sporet rundt på internett.
 
-1. Informasjonskapsler (Cookies) Denne nettsiden er bygget og driftes via plattformen Squarespace. Squarespace plasserer informasjonskapsler (små tekstfiler) i nettleseren din for å levere tjenesten:
+* Nettstedet bruker **ingen informasjonskapsler (cookies)**.
+* Det finnes **ingen reklame**, ingen sporing på tvers av nettsteder og ingen salg av data.
+* Nettstedet har ingen innlogging, ingen kommentarfelt og ingen kontaktskjemaer som lagrer personopplysninger om deg.
+* Besøksstatistikken samles inn helt anonymt via **Umami**, slik at jeg kun kan se overordnede tall (for eksempel hvor mange som leser en artikkel), aldri hvem du er.
 
-Nødvendige og funksjonelle informasjonskapsler: Disse sørger for at nettsiden fungerer teknisk som den skal, at den er sikker, og at den laster raskt. Disse er alltid aktive.
+---
 
-Analytiske informasjonskapsler: Disse samler inn anonym statistikk, for eksempel hvor mange som besøker siden og hvilke undersider som blir lest. Disse aktiveres kun dersom du gir aktivt samtykke ved å klikke «Godta alle» i vårt cookie-banner.
+## 1. Hvem som driver nettstedet
 
-2. Formålet med datainnsamlingen Den anonyme statistikken brukes utelukkende for å gi et overblikk over nettsidens trafikk og for å se hvilket innhold som er til mest nytte for leserne. Det samles ikke inn opplysninger som kan identifisere deg som enkeltperson.
+**Operativsystem PDA** (`https://ospda.com`) er et privat, ikke-kommersielt nettsted som deler personlige erfaringer, verktøy og refleksjoner. Nettstedet har ingen kommersielle samarbeidspartnere og viser ingen annonser.
 
-3. Deling av informasjon Ingen data eller informasjon om besøkende blir solgt, byttet eller delt med eksterne tredjeparter. All anonymisert data håndteres trygt på Squarespace sine servere kun for drift av denne nettsiden.
+---
 
-4. Dine rettigheter og valg Du har full kontroll over egne data. Du kan velge å avvise analytiske informasjonskapsler i banneret som dukker opp første gang du besøker siden (via «Innstillinger for informasjonskapsler»). Du kan også når som helst slette eller blokkere informasjonskapsler direkte i innstillingene i din egen nettleser.
+## 2. Ingen informasjonskapsler (cookies)
 
-5. Kontaktinformasjon Dersom du har spørsmål knyttet til informasjonskapsler eller personvern på denne nettsiden, er du velkommen til å ta kontakt.
+`ospda.com` setter ingen informasjonskapsler (cookies) i nettleseren din og bruker ikke lokal lagring (*localStorage*) til sporing eller markedsføring. Derfor møter du heller ikke noe samtykkebanner for cookies når du besøker siden.
 
-Behandlingsansvarlig: Forfatteren bak OS PDA E-post: ospdainfo@gmail.com
+---
+
+## 3. Anonym besøksstatistikk (Umami)
+
+For å forstå hvilke tekster som er til mest nytte – og om lenker og sider fungerer som de skal – bruker dette nettstedet den personvernfokuserte analysetjenesten **Umami** (Umami Cloud).
+
+Umami er bygget for å respektere personvernet ditt og fungerer på følgende måte:
+
+* **Ingen cookies og ingen personprofiler:** Umami lagrer ingen informasjonskapsler på enheten din og kan ikke følge deg fra nettsted til nettsted eller kjenne deg igjen fra én dag til den neste.
+* **Hva som måles (kun samlede, anonyme tall):** Hvilke sider som blir besøkt, hvilket nettsted en besøkende eventuelt klikket seg inn fra (henviser), omtrentlig land basert på oppslag uten lagring av IP-adresse, samt overordnet type enhet, operativsystem og nettleser (for eksempel mobil eller PC).
+* **Hva som ikke lagres:** Navn, e-postadresse, fullstendig IP-adresse eller annen informasjon som kan knyttes direkte til deg som enkeltperson.
+
+All statistikk vises kun som aggregerte tall, og formålet er utelukkende å forbedre innholdet og lesbarheten på nettstedet.
+
+---
+
+## 4. Teknisk drift og sikkerhet (GitHub Pages)
+
+Nettstedet er laget som statiske nettsider og driftes teknisk via **GitHub Pages**, en tjeneste levert av GitHub, Inc.
+
+Når du laster inn en side på `ospda.com`, overfører nettleseren din automatisk teknisk informasjon som er nødvendig for å sende deg nettsiden på en trygg og kryptert måte (HTTPS). Av hensyn til teknisk sikkerhet, driftssikkerhet og beskyttelse mot dataangrep kan GitHub midlertidig behandle tekniske serverlogger, inkludert IP-adressen til den som besøker siden.
+
+Jeg som eier av `ospda.com` har **ikke** tilgang til disse serverloggene eller IP-adressene. Behandlingen skjer utelukkende på GitHubs side som en del av sikker og stabil drift av plattformen, i tråd med [GitHubs egen personvernerklæring](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+
+---
+
+## 5. Søkefunksjonen på nettstedet
+
+Søkefeltet på `ospda.com` kjører lokalt direkte i din egen nettleser ved hjelp av en statisk søkeindeks. Det du skriver i søkefeltet blir ikke sendt til noen ekstern søkedatabase og lagres ikke hos meg.
+
+---
+
+## 6. Eksterne lenker
+
+Enkelte artikler inneholder lenker til eksterne nettsteder – for eksempel boktips, bibliotek, hjelpetelefoner eller relevante ressurser. Når du klikker på en ekstern lenke og forlater `ospda.com`, gjelder personvernerklæringen og retningslinjene til det nettstedet du besøker.
+
+---
+
+## 7. Dine rettigheter og kontakt
+
+Ettersom `ospda.com` ikke samler inn navn, e-postadresser, brukerkontoer eller andre personopplysninger som kan identifisere deg, har jeg heller ingen persondata lagret om deg som kan utleveres eller slettes.
+
+Har du likevel spørsmål om personvern på dette nettstedet, eller oppdager noe som ikke fungerer som beskrevet her, kan du ta kontakt på: ospdainfo@gmail.com . 
+Du har også alltid rett til å klage til [Datatilsynet](https://www.datatilsynet.no/) dersom du mener personopplysninger blir behandlet i strid med regelverket.
+
+---
+
+*Sist oppdatert: 29. desember 2026.*
+
+[← Tilbake til forsiden](index.qmd)
