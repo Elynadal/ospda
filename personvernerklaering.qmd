@@ -1,0 +1,24 @@
+---
+title: "Personvernerklæring"
+date: "2026-07-20"
+---
+
+## Personvernerklæring for OS PDA
+
+Denne personvernerklæringen forklarer hvordan informasjon samles inn og brukes når du besøker nettsiden [www.ospda.com](https://www.ospda.com). Dette er en personlig, ikke-kommersiell nettside, og formålet er ikke å samle inn personopplysninger, men å dele erfaringer og verktøy.
+
+1. Informasjonskapsler (Cookies) Denne nettsiden er bygget og driftes via plattformen Squarespace. Squarespace plasserer informasjonskapsler (små tekstfiler) i nettleseren din for å levere tjenesten:
+
+Nødvendige og funksjonelle informasjonskapsler: Disse sørger for at nettsiden fungerer teknisk som den skal, at den er sikker, og at den laster raskt. Disse er alltid aktive.
+
+Analytiske informasjonskapsler: Disse samler inn anonym statistikk, for eksempel hvor mange som besøker siden og hvilke undersider som blir lest. Disse aktiveres kun dersom du gir aktivt samtykke ved å klikke «Godta alle» i vårt cookie-banner.
+
+2. Formålet med datainnsamlingen Den anonyme statistikken brukes utelukkende for å gi et overblikk over nettsidens trafikk og for å se hvilket innhold som er til mest nytte for leserne. Det samles ikke inn opplysninger som kan identifisere deg som enkeltperson.
+
+3. Deling av informasjon Ingen data eller informasjon om besøkende blir solgt, byttet eller delt med eksterne tredjeparter. All anonymisert data håndteres trygt på Squarespace sine servere kun for drift av denne nettsiden.
+
+4. Dine rettigheter og valg Du har full kontroll over egne data. Du kan velge å avvise analytiske informasjonskapsler i banneret som dukker opp første gang du besøker siden (via «Innstillinger for informasjonskapsler»). Du kan også når som helst slette eller blokkere informasjonskapsler direkte i innstillingene i din egen nettleser.
+
+5. Kontaktinformasjon Dersom du har spørsmål knyttet til informasjonskapsler eller personvern på denne nettsiden, er du velkommen til å ta kontakt.
+
+Behandlingsansvarlig: Forfatteren bak OS PDA E-post: ospdainfo@gmail.com

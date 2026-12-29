@@ -1,0 +1,7 @@
+.quarto/
+_site/
+ospda_komplett.txt
+bygg_ospda.py
+
+/.quarto/
+**/*.quarto_ipynb

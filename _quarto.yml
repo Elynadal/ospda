@@ -1,0 +1,104 @@
+project:
+  type: website
+
+website:
+  title: "Operativsystem PDA"
+  search: true
+  navbar:
+    left:
+      - href: index.qmd
+        text: Hjem
+      - href: operativsystemet.qmd
+        text: Operativsystemet
+      - href: den-trygge-sirkelen.qmd
+        text: Den trygge sirkelen
+      - href: about-2.qmd
+        text: Om meg
+  sidebar:
+    style: "docked"
+    search: true
+    collapse-level: 1
+    contents:
+      - href: index.qmd
+        text: Hjem
+      - href: operativsystemet.qmd
+        text: Operativsystem 2.0
+      - href: den-trygge-sirkelen.qmd
+        text: Den trygge sirkelen
+      - section: "Forstå hjernen"
+        href: forstaa-hjernen.qmd
+        contents:
+          - krav.qmd
+          - elektroner-og-iteratorer.qmd
+          - hukommelse-og-mestring.qmd
+          - hva-spiste-jeg-til-frokost.qmd
+          - nevroplastisitet.qmd
+          - trass-eller-utholdenhet.qmd
+          - dunning-kruger-effekten.qmd
+          - ansiktsblindhet-og-afantasi.qmd
+          - aa-leve-med-did.qmd
+          - rsd.qmd
+      - section: "Verktøy"
+        href: verktoey.qmd
+        contents:
+          - a-lre-a-trste-seg-selv.qmd
+          - foelelsesregulering.qmd
+          - her-og-naa.qmd
+          - hack-mot-gruing.qmd
+          - bruke-ki-til-aa-forske-paa-meg-selv.qmd
+          - soevn.qmd
+          - musikkterapi.qmd
+          - mindset-og-resiliens.qmd
+      - section: "Studier & Vaner"
+        href: studier-og-vaner.qmd
+        contents:
+          - prokrastinering.qmd
+          - studieteknikk-sir.qmd
+          - muntlig-eksamen-med-angst.qmd
+          - skriftlig-eksamen-og-viljestyrke.qmd
+          - tilbakefall-og-mvg.qmd
+      - section: "Relasjoner"
+        href: relasjoner.qmd
+        contents:
+          - tillit.qmd
+          - eksperten.qmd
+          - livsreiser-og-grenser.qmd
+          - daarlige-forhold.qmd
+          - forsvarsmessig-avstandstaking.qmd
+          - aa-bli-sett.qmd
+      - section: "Min reise"
+        href: min-reise-1.qmd
+        contents:
+          - min-vei.qmd
+          - min-historie.qmd
+          - bryte-ut-av-pasientrollen.qmd
+          - provokativ-behandling.qmd
+          - ansvar-for-eget-liv.qmd
+          - offermentalitet.qmd
+          - aa-faa-en-stemme.qmd
+          - hap.qmd
+      - section: "Om & Glede"
+        href: om-glede.qmd
+        contents:
+          - about-2.qmd
+          - a-dyrke-det-gode.qmd
+          - autistisk-glede.qmd
+          - god-nok.qmd
+          - ikke-binr-og-regnbueperson.qmd
+          - godt-lest.qmd
+  page-footer:
+    left: "Operativsystem PDA"
+    right:
+      - text: "Personvernerklæring"
+        href: personvernerklaering.qmd
+
+format:
+  html:
+    theme:
+      light: litera
+      dark: darkly
+    css: styles.css
+    toc: true
+    toc-title: "På denne siden"
+
+lang: nb

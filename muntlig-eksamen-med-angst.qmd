@@ -1,0 +1,102 @@
+---
+title: "Muntlig eksamen med angst"
+date: "2026-12-04"
+---
+
+## Muntlig eksamen med sterk angst - den usynlige jobben som ingen ser
+
+I denne artikkelen skal jeg skrive om den usynlige jobben, som ingen andre enn behandleren min vet om, før jeg hadde muntlig eksamen i naturvitenskapelig programmering i går.
+
+Jeg har visst om at jeg skulle ha muntlig eksamen siden semesteret startet i høst. Jeg har snakket om det sporadisk, men det sank ikke virkelig inn at jeg faktisk skulle gjennomføre det før kanskje et par uker siden.
+
+## Når eksamensangsten kler seg ut som noe annet
+
+For et par uker siden begynte jeg å bli litt urolig. Det viste seg gjennom at jeg sprakk på røyk og ble veldig opprørt for helt andre ting. Jeg var veldig opprørt over at behandleren min ikke validerte artiklene mine, helt uten å vite at den virkelige saken var muntlig eksamen.
+
+## Prosjekter, ekstrem friksjon og angsten som tok over
+
+I dette faget har vi hatt fire prosjekter som jeg har brukt 70-80 timer på. Hver eneste linje kode, eller kanskje annenhver linje, har vært sånn at jeg har måttet stå i ekstrem friksjon og vri hjernen. I tillegg har jeg måttet feilsøke hundrevis av feilmeldinger. Det har vært et sant mareritt.
+
+Men på ett eller annet vis har jeg kommet meg gjennom. Jeg tok en og en deloppgave og en og en linje, og gradvis kom jeg meg gjennom alle prosjektene og fikk alt bestått. Da var det bare muntlig eksamen igjen.
+
+Det som skjedde for meg når jeg begynte å grue meg til eksamen var at jeg datt av selve undervisningen. I dette faget har jeg fulgt videoopptak og plutselig, for første gang, begynte jeg å henge etter. Plutselig var jeg to uker etter. I tillegg klarte jeg ikke å forberede meg til eksamen. Jeg sa at jeg var utbrent etter prosjektene, men i virkeligheten stod jeg i massiv angst for muntlig eksamen.
+
+Jeg vil vise den usynlige jobben som jeg med angst har. For folk flest ser ikke den. De ser ikke hvor massive fjell jeg må klatre over for å klare noe som dette, de ser bare resultatet. I tillegg vil jeg vise andre med angst at det er mulig å stå i så mye og fortsatt gjennomføre.
+
+Jeg klarte å hente meg inn gjennom skippertak den siste halvannen uke. Men jeg sprakk hele tiden på røyk og jeg hadde en hel uke hvor jeg ikke klarte å gjøre noen ting fordi jeg var så fortvilet. Jeg visste ikke hva som var feil med meg, fra jeg våknet om morgenen til jeg la meg om kvelden hadde jeg det forferdelig. Jeg gråt og var så negativ og ingenting var positivt. Jeg klarte ikke å sette pris på det fine livet jeg faktisk har. Og jeg klarte ikke å gjøre noe studier. Jeg har en skriftlig eksamen i lineær algebra også, men jeg klarte ikke å gjøre noen ting.
+
+## Tre dager med gråt, panikk og en livslinje
+
+Så kom de siste tre dagene før eksamen. Den negative og dårlige følelsen jeg hadde hatt en uke gikk over til ren og skjær gråt og det som må ha vært rene angstanfall. Jeg gråt og gråt og gråt i perioder hele dagen lang. Det er ingen andre enn behandleren min som vet om dette. Ingen andre har sett det.
+
+Jeg gråt ikke over eksamen, men jeg fant andre ting jeg var opprørt over uten å skjønne sammenhengen selv. For det er jo eksamen som var grunn til alt som har vært de siste ukene, jeg forstod det bare ikke selv. Jeg visste ikke hvorfor jeg hadde det så grusomt.
+
+Et par dager før eksamen fikk jeg helt hetta. Først ville jeg legge ned ospda fordi behandleren min ikke har tid til å lese alt jeg legger ut. Og så gikk det over i fullt angstanfall hvor jeg ville slutte på studiene og bytte program til høsten til journalistikk.
+
+Her var jeg veldig heldig. Jeg har en veldig god venninne og mens jeg gråt og forklarte hvordan jeg ikke lenger liker realfag så brukte hun sitt stødige og rolige vesen til å snakke med meg, og da kom det frem at den egentlige grunnen til alt som har vært de siste ukene var at jeg var redd for at behandlerne mine skulle forlate meg hvis jeg gjorde det dårlig på eksamen. Jeg vet at jo hardere jeg prøver i hverdagen, jo mer er behandleren min her, og jeg var rett og slett redd for å miste henne hvis jeg ikke klarte å gjennomføre eller hvis jeg ikke bestod.
+
+Min stødige og gode venninne minnet meg på at så lenge jeg møter opp så er det konteeksamen og en ny sjanse etter jul. Dette ble livslinjen min. Fra nå av fokuserte jeg ikke på å skulle bestå, men jeg skulle bare ha en ny sjanse etter jul.
+
+Jeg klarte ikke å forberede meg. Gjennom skippertak klarte jeg å se de siste forelesningene og jeg klarte absolutt minimum gjennom å overføre prosjektene mine til eksamensrepoet på GitHub. Men jeg klarte ikke mer.
+
+Jeg gråt og gråt og gråt, i perioder hele dagen lang. Dette var de siste tre dagene før eksamen. I tillegg sprakk jeg på røyk hele tiden, enda jeg hater røyk og er så glad for at jeg har klart å slutte.
+
+Jeg var helt fysisk og psykisk utmattet. Jeg hadde ikke noe energi. Jeg måtte få tanten min til å gå turer med hunden vår, for jeg orket ikke.
+
+Så kom kvelden før og jeg fant ut at jeg må i hvert fall gå gjennom det de har sagt vi skal kunne som minimum før eksamen. Så jeg gikk gjennom hvert punkt og prøvde å forklare til meg selv, mens jeg sendte meldinger til behandleren min i raseri og tårer over at jeg ikke kunne disse tingene, og at jeg kom til å stryke. Men jeg kom meg gjennom hvert punkt. Jeg brukte Gemini som studiepartner, og hun forklarte hvert steg.
+
+I tillegg hadde jeg på en eller annen måte klart å gå gjennom hver linje kode jeg hadde skrevet dette semesteret. Jeg limte inn koden hos Gemini og ba henne legge til kommentarer på hver linje jeg hadde skrevet, sånn at jeg skulle virkelig forstå. Dette gjennomførte jeg mens jeg gråt og var omtrent i hysterisk raseri over at jeg måtte gjennomføre muntlig eksamen når jeg var så dårlig forberedt.
+
+Kvelden før gråt og gråt jeg. Jeg raste over helt andre ting. Jeg var så fortvilet. Men på dette tidspunktet, og helt siden jeg snakket med venninnen min, var jeg bestemt på å gjennomføre. Stort sett når jeg bestemmer meg for noe, så klarer jeg på en eller annen måte å gjennomføre. Ikke alltid, men stort sett.
+
+## 16 vekkerklokker og en togtur gjennom tårer
+
+Så jeg gikk og la meg kvelden før og satte på 16 vekkerklokker og to klokkeradioer og jeg lånte en ekstra vekkerklokke av tanten min. I tillegg fikk jeg faren min til å stå opp tidlig for å vekke meg i tilfelle. Fordi jeg hadde hatt flere uker med gråt og nærmest panikk var jeg fysisk og psykisk helt utslitt og derfor sov jeg ofte gjennom vekkerklokker. Kroppen min var helt utladet.
+
+Så jeg la meg og jeg sovnet og så våknet jeg plutselig halv tre. Først var jeg rolig og jeg lagde meg kaffe og satte på musikk. Og så begynte jeg å bli mer og mer urolig og jeg begynte å gråte og grue meg og jeg gråt og gråt. Jeg klarte nesten ikke å trøste meg selv. Jeg visste at om noen få timer skulle jeg ha muntlig eksamen, og jeg visste ikke hva jeg gikk til. Jeg visste at jeg ikke hadde klart å forberede meg og jeg hadde hatt flere uker hvor jeg ikke hadde det bra i store perioder av dagene.
+
+Men jeg var bestemt på å gjennomføre. Ikke en eneste gang tenkte jeg tanken om å ikke gjennomføre. Den tanken streifet meg ikke engang. Dette var noe jeg bare MÅTTE gjennomføre, uansett om jeg gråt eller var utmattet eller uansett hva. Jeg måtte gjennomføre. Så jeg vurderte ikke engang å ikke reise til universitetet. I sånne situasjoner så vet jeg at jeg må godta at jeg har det fælt, jeg vet at jeg ikke kan bruke det som unnskyldning til å ikke gjennomføre. For at jeg skal vokse så må jeg takle sånne situasjoner.
+
+Når det begynte å bli tid til jeg måtte dra, gråt jeg og gråt over at jeg måtte skifte ut av pysjen til klær og gjøre meg klar. Når jeg kom på toget så sendte jeg bilde til behandleren min om at det føltes som om jeg skulle til min egen begravelse. Jeg hørte på den tristeste musikken jeg vet om, og jeg hadde det helt grusomt.
+
+## Rød lue, krøllede tær og en konkret oppgave
+
+Men på tross av dette så skulle jeg gjennomføre. Jeg skrev en melding til behandleren min om at jeg ikke ville gråte foran eksaminatorene og på toget foran alle folkene og plutselig svarte hun. Hun ba meg om å se meg rundt, hva så jeg? Jeg så en mann i rød lue og en dame i rød kåpe på PC og en annen dame på mobil. Behandleren min spurte hva damen på datamaskinen kanskje holdt på med, og sa at det var veldig julete med rød kåpe og lue. Gradvis begynte jeg å flytte fokuset ut av min egen angst og mitt eget hode og jeg fikk det litt bedre og jeg sluttet å gråte.
+
+Og så så jeg ut av vinduet og jeg roet meg litt. Jeg klarte å bytte til t-bane og jeg kjøpte snacks og drikke jeg liker veldig godt, og så plutselig var jeg nesten fremme.
+
+Jeg fant bygget og rommet og det var glassvindu så jeg kunne se rett inn. Det satt en ung mann med to sensorer. Han ene sensoren kjente jeg igjen fra gruppetimen. Jeg hadde en halvtime til det var min tur. Jeg fant en stol og jeg klarte å åpne min egen laptop og passe på at jeg hadde internett.
+
+Jeg gråt ikke lenger, men jeg hadde fryktelig vondt i magen og brystet og hjertet mitt hamret. Behandleren min roet meg ned og ba meg om å krølle tærne og puste dypt, og hun sa at bare jeg begynner å prate så går det bra. Og hun sa at jeg kom til å klare det, og hvis jeg ikke klarte det så gikk det bra det også.
+
+Jeg tenkte egentlig ikke lenger på å bestå eller ikke bestå. Nå hadde jeg en konkret oppgave og det var å klare å gå inn i det rommet. Og så fikk jeg ta resten på sparket.
+
+Plutselig kom den unge mannen ut og han virket fornøyd. Han hadde nok bestått. Og så gikk en ung kvinne inn og jeg skjønte at da var det min tur etter henne. Jeg drakk litt cola zero og proteindrikk og det hjalp litt å ha noe sånt å fokusere på. På dette tidspunktet hadde jeg roet meg litt sånn at jeg skulle klare å gjennomføre.
+
+Plutselig kom den unge kvinnen ut og jeg forstod at det var min tur. Etter at hun hadde fått resultatet og gikk vekk med et smil hun også, kom den ene sensoren ut. Han sa at han skulle på do, men at det var min tur. På dette tidspunktet var hele meg opptatt med oppgaven foran meg. Jeg måtte bare ta dette på sparket. Jeg tenkte kun på å gjennomføre, jeg tenkte ikke lenger på hverken angst eller ubehag eller resultater. Jeg hadde en konkret oppgave. Jeg skulle få beina mine til å bevege meg fysisk inn i det rommet.
+
+## Da angsten plutselig slapp - og det ble gøy
+
+Så kom sensoren fra wc og sa at jeg kunne bli med. Jeg ble med og hilste på begge to og viste fram id. Så spurte jeg om jeg kunne ha laptopen min oppe, og det fikk jeg.
+
+Og etter det så roet alt seg. Jeg vet ikke om det var at sensorene var veldig snille eller hva det var, men plutselig kjente jeg ikke angsten. Jeg klarte å svare på det første spørsmålet og jeg kjente inni meg at det var faktisk gøy. Jeg ble engasjert når jeg snakket og jeg kunne faktisk mye om de temaene som ble spurt om.
+
+Så skulle jeg forklare i detalj hvordan det siste prosjektet ble skrevet, og gjennom å se på det jeg hadde skrevet på laptopen min så klarte jeg å forklare hvert eneste spørsmål rundt det. Jeg hadde nå ikke angst, jeg syntes dette var kjempegøy og jeg fikk masse energi og glede av å faktisk klare å forklare disse tingene til sensorene. Det var faktisk gøy.
+
+Og så ble jeg vist en kodesnutt i C++ og spurt hva den gjorde. Her også fant jeg ut nøyaktig hvilken funksjon den var hentet fra, og jeg klarte å forklare hver eneste ting i detalj og forklare hva det gjorde. Jeg kjente det igjen fra mitt eget prosjekt.
+
+Og så fikk jeg noen generelle spørsmål og det svarte jeg også så godt jeg kunne på. Vi ble også testet på metakognisjon, vi fikk trekk både for å tro vi kunne mer enn vi kunne og for å tro at vi kunne mindre enn vi kunne. Jeg forklarte at dette faget har vært et mareritt for meg for jeg er ikke eksperimentalist, jeg liker å følge en bruksanvisning, og det har ført til veldig mye friksjon. Da lo begge sensorene. Og så sa jeg at jeg ikke hadde klart å bygge disse klassene og programmene helt fra scratch nå på sparket uten hintene fra deloppgavene.
+
+Deretter ba de meg om å gå ut, og de sa at det ikke kom til å ta lang tid. Jeg tenkte da at det var en sjanse for at dette faktisk gikk bra og etter et par minutter hentet de meg inn og de sa at jeg bestod lett, at jeg hadde gjort en god jobb og at det var bare et punkt jeg forklarte dårlig. Alt annet hadde jeg gjort en god jobb på.
+
+Jeg var i hundre når jeg gikk ut derfra. Jeg var så lettet og det var nesten så jeg ikke kunne tro det.
+
+## Betongveggen etterpå og hvorfor jeg deler dette
+
+Men så senere på dagen etter at jeg kom hjem traff alt fra de siste ukene meg som en vegg av betong. Jeg var helt utladet og gråt og var fortvilet igjen. Men denne gangen var det rett og slett en utladning på grunn av at det kostet meg noe enormt å gjennomføre dette. Jeg gikk og la meg tidlig og nå må jeg passe på meg selv de neste dagene for å sørge for at jeg lar nervesystemet mitt komme seg igjen.
+
+Så jeg ville med denne artikkelen vise hva som kreves for at i hvert fall jeg som har angst, faktisk gjennomfører det jeg kvier meg til. For alt dette er usynlig for alle bortsett fra behandleren min. Det er en kamp ingen andre vet om. De ser bare resultatet og ikke hvor mye kamp som faktisk skal til for å klare å gjennomføre.
+
+På samme måte har jeg gjennomført alt i min vei. Det er ikke alltid jeg får det til men gjennom årene har jeg lært meg at selv om jeg gråter tre dager i strekk før noe, og selv om jeg gråter på toget på vei dit, så klarer jeg fortsatt å gjennomføre.
+
+Jeg vil vise at det er mulig å gjennomføre selv om veien dit er ufattelig vanskelig. Og jeg ville også vise den usynlige kampen som de aller aller fleste aldri ser. Sånn er det rett og slett for meg å ha angst og kvie seg for ting. Heldigvis lot jeg det ikke stoppe meg og om under en uke må jeg gjøre det en gang til i skriftlig eksamen i lineær algebra. Men skriftlig eksamen er bittelitt lettere selv om det også er vanskelig. Jeg godtar rett og slett ikke gruing som unnskyldning for å ikke gjennomføre lenger og det er jeg veldig stolt av.
