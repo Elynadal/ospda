@@ -1,8 +1,11 @@
 project:
   type: website
+  resources:
+    - CNAME
 
 website:
   title: "Operativsystem PDA"
+  site-url: https://www.ospda.com
   search: true
   navbar:
     left:
@@ -100,5 +103,6 @@ format:
     css: styles.css
     toc: true
     toc-title: "På denne siden"
-
+    include-in-header: 
+      text: <script defer src="https://cloud.umami.is/script.js" data-website-id="d6332e19-8136-4ccc-9dc1-80f9cb400f3b"></script>
 lang: nb
