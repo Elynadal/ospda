@@ -5,52 +5,52 @@ date: "2026-12-25"
 
 Her har jeg samlet tekstene mine om hvordan en nevrodivergent og kravfølsom hjerne oppleves fra innsiden – uten skam, uten A4-mal og med et språk som faktisk gir mening. Du trenger ikke lese alt eller følge noen bestemt rekkefølge – bare klikk deg inn på det som gjør deg nysgjerrig i dag.
 
-## Den trygge sirkelen →
+## [Den trygge sirkelen →](den-trygge-sirkelen.qmd)
 
 Gratis, lettlest 42-siders bok jeg har oversatt til norsk fra PDA Safe Circle. Den ga meg et helt nytt språk for nervesystemet mitt, og er fin også for mennesker uten PDA.
 
-## Krav →
+## [Krav →](krav.qmd)
 
 Hvorfor selvvalgte ytre krav ofte går greit, mens helt velmente personlige forventninger kan slå av en bryter i kroppen – og hvordan behandleren min jobber rundt det.
 
-## Trass eller utholdenhet →
+## [Trass eller utholdenhet →](trass-eller-utholdenhet.qmd)
 
 Om hvor mye ord betyr, og hvordan egenskapen mange stempler som «trass» i virkeligheten har vært en livreddende utholdenhet.
 
-## Autistisk glede →
+## [Autistisk glede →](autistisk-glede.qmd)
 
 Om uhemmet, barnlig livsglede som en superkraft i hverdagen – og hvor vondt det er når ekte begeistring blir misforstått som sykdom.
 
-## Elektroner og iteratorer →
+## [Elektroner og iteratorer →](elektroner-og-iteratorer.qmd)
 
 Hvorfor PDA ligner et elektron som nekter å presses inn i en boks, og hvordan programmering ga meg metaforen iteratorhjerne.
 
-## Hukommelse og mestring →
+## [Hukommelse og mestring →](hukommelse-og-mestring.qmd)
 
 Førti år med frykt for å være ødelagt, 1 av 20 riktige på en minnetest – og hvorfor en hjerne som lærer én og én ting i dybden likevel mestrer realfag.
 
-## Hva spiste jeg til frokost? →
+## [Hva spiste jeg til frokost? →](hva-spiste-jeg-til-frokost.qmd)
 
 Om «gullfiskhukommelse», en intakt database som bare trenger påminnere, og befrielsen i å slutte å få panikk over det man glemmer.
 
-## Dunning-kruger-effekten og mount stupid →
+## [Dunning-kruger-effekten og mount stupid →](dunning-kruger-effekten.qmd)
 
 Om Dunning-Kruger-effekten vendt innover mot selvinnsikt – hvordan jeg trodde jeg kjente meg selv lenge før jeg hadde språk for følelser, og hvorfor det å ramle ned fra «Mount Stupid» er startskuddet til ekte utvikling.
 
-## Ansiktsblindhet og afantasi →
+## [Ansiktsblindhet og afantasi →](ansiktsblindhet-og-afantasi.qmd)
 
 Om prosopagnosi og afantasi innenfra – fra en grov skisse av et eple, tårer etter frisørtimen og tre måneder før jeg kjente igjen behandleren min på kafé, til hvorfor øynene, smilet og energien til et menneske betyr alt.
 
-## Forsvarsmessig avstandstaking →
+## [Forsvarsmessig avstandstaking →](forsvarsmessig-avstandstaking.qmd)
 
 Om hvordan egen usikkerhet kan få oss til å skyve bort andre som strever og tro at vi er «for friske» for hjelp – fra å blånekte for angst og aktivitetshus i årevis, til å oppdage at menneskeverd ikke måles i funksjonsevne.
 
-## Å leve godt med did i hverdagen →
+## [Å leve godt med did i hverdagen →](aa-leve-med-did.qmd)
 
 Hvordan dissosiativ identitetsforstyrrelse faktisk oppleves i en velfungerende hverdag – langt unna Netflix og sirkuskunster. Om murer mellom rom i hjernen, tenåringsdelen Kraftpluggen med det brede smilet, og hvorfor man ikke trenger å telle deler for å være ett helt menneske.
 
-## RSD - ekstrem følsomhet for opplevd avvisning →
+## [RSD - ekstrem følsomhet for opplevd avvisning →](rsd.qmd)
 
 Om hvordan et gjesp, et skjevt smil eller følelsen av at noen ikke bryr seg kan få selv din nærmeste omsorgsperson til å «slutte å eksistere» inni deg på et sekund – og hvorfor det å tørre å si unnskyld på ordentlig ble nøkkelen til å reparere og beholde gode mennesker.
 
-Vil du lese videre? Ta en titt på Verktøy, Studier & vaner, eller gå tilbake til Forsiden.
+Vil du lese videre? Ta en titt på [Verktøy](verktoey.qmd), [Studier & vaner](studier-og-vaner.qmd), eller gå tilbake til [Forsiden](index.qmd).

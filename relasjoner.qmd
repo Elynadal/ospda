@@ -5,32 +5,32 @@ date: "2026-12-25"
 
 Ingen bygger en helt ny grunnmur i et vakuum. Her har jeg samlet tekstene om å bli sett for første gang som voksen, bygge tillit gjennom små drypp over år, finne sin egen stemme, møtes i øyehøyde og sette sunne grenser.
 
-## Å bli sett →
+## [Å bli sett →](aa-bli-sett.qmd)
 
 Fra barndommens timelange samtaler foran baderomsspeilet til å bli «oppdratt på nytt som voksen», et smil og en fremtrukket stol på aktivitetshuset, og motet til å rekke ut hånda først.
 
-## Tillit →
+## [Tillit →](tillit.qmd)
 
 Hvorfor kroppen min trengte ti år med daglige «små drypp» av godhet før den følte seg trygg, og tretten år før «jeg er glad i deg» endelig kunne lande uten indre protest.
 
-## Å få en stemme →
+## [Å få en stemme →](aa-faa-en-stemme.qmd)
 
 Fra å komme inn i psykiatrien som 27-åring uten språk for egne følelser, til hvordan skriftlig kommunikasjon og skrivingen på ospda bygget nye nervebaner.
 
-## Eksperten →
+## [Eksperten →](eksperten.qmd)
 
 Forskjellen på arrogante autoriteter ovenfra og ekte fagfolk i øyehøyde – om titlene jeg tok feil av, en Golden Retriever med «doktorgrad i kosing», og mennesket bak tittelen.
 
-## Livsreiser og grenser →
+## [Livsreiser og grenser →](livsreiser-og-grenser.qmd)
 
 Hvordan erkjennelsen av at alle eier sin egen livsreise gjorde det mulig å ha medfølelse med andre – og samtidig sette tydelige grenser for å beskytte egen helse.
 
-## Håp →
+## [Håp →](hap.qmd)
 
 Om årene da jeg ikke klarte å tenke én time frem i tid, menneskene som bar håpet for meg da alt var svart, og hvordan fremtidstroen gradvis vokste tilbake.
 
-## Dårlige forhold - man kan få et nytt liv →
+## [Dårlige forhold - man kan få et nytt liv →](daarlige-forhold.qmd)
 
 Om stille varsellamper i usunne og manipulerende forhold – fra ytterdør-testen og dobbeltansiktet ingen andre ser, til hvorfor autisme, traumer og en iteratorhjerne kan gjøre mønsteret vanskelig å oppdage, og hvor du kan rekke ut en hånd.
 
-Vil du lese videre? Ta en titt på Min reise, Om & glede, eller gå tilbake til Forsiden.
+Vil du lese videre? Ta en titt på [Min reise](min-reise-1.qmd), [Om & glede](om-glede.qmd), eller gå tilbake til [Forsiden](index.qmd).

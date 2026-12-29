@@ -5,32 +5,32 @@ date: "2026-12-25"
 
 Her skriver jeg om hvordan jeg programmerer nye nervebaner, lurer prokrastinering, studerer realfag på universitetet og gjennomfører eksamener selv når angsten og motstanden er massiv. Framskritt, aldri perfeksjon.
 
-## Verktøy mot prokrastinering →
+## [Verktøy mot prokrastinering →](prokrastinering.qmd)
 
 Slik tilpasset jeg BEDS-M-systemet, «ukesmeny» og det aller minste mulige steget – å legge fra seg mobilen og se bort – til mitt eget nervesystem.
 
-## Studieteknikk: SIR →
+## [Studieteknikk: SIR →](studieteknikk-sir.qmd)
 
 En ren og praktisk innføring i Spaced Interleaved Retrieval – hvordan man repeterer fra flere vinkler over tid for å avdekke kunnskapshull og lære i dybden.
 
-## Hack mot gruing →
+## [Hack mot gruing →](hack-mot-gruing.qmd)
 
 Et helt konkret eksempel på 20-minutters skriveøvelsen der man skriver i nåtid om å mestre hverdagen man gruer seg aller mest til.
 
-## Muntlig eksamen med angst →
+## [Muntlig eksamen med angst →](muntlig-eksamen-med-angst.qmd)
 
 Den usynlige kampen ingen ser bak et bestått resultat: tre dager med gråt, 16 vekkerklokker, en rød lue på toget og gleden som plutselig slapp til i eksamensrommet.
 
-## Skriftlig eksamen og viljestyrke →
+## [Skriftlig eksamen og viljestyrke →](skriftlig-eksamen-og-viljestyrke.qmd)
 
 Om å få låne håp av heiagjengen, stille til eksamen i lineær algebra etter en marerittmorgen, og beviset på at man gjør studiene for sin egen del.
 
-## Nevroplastisitet →
+## [Nevroplastisitet →](nevroplastisitet.qmd)
 
 Hvorfor hjernen er nøytral og programmeres av hvert lille valg i hverdagen – fra å plukke opp en sokk eller gå forbi butikken, til å bygge nye motorveier i hodet.
 
-## Mindset og resiliens →
+## [Mindset og resiliens →](mindset-og-resiliens.qmd)
 
 Tankesett for eierskap, livskraft og somatisk regulering – og hvorfor smerte og sorg er indikatorlys i cockpiten, ikke rattet som styrer kursen.
 
-Vil du lese videre? Ta en titt på Verktøy, Min reise, eller gå tilbake til Forsiden.
+Vil du lese videre? Ta en titt på [Verktøy](verktoey.qmd), [Min reise](min-reise-1.qmd), eller gå tilbake til [Forsiden](index.qmd).

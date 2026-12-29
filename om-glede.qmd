@@ -5,24 +5,24 @@ date: "2026-12-25"
 
 Hvem som står bak Operativsystem PDA, verdiene jeg styrer livet etter, retten til å ikke være A4 i en A4-verden, og bøkene som forandret hvordan jeg forstår meg selv.
 
-## Om meg →
+## [Om meg →](about-2.qmd)
 
 Kort om mennesket bak siden, superkreftene i et massivt driv for autonomi, og mottoet mitt: framskritt, aldri perfeksjon.
 
-## Hvordan jeg dyrker det gode →
+## [Hvordan jeg dyrker det gode →](a-dyrke-det-gode.qmd)
 
 Gledesboksen jeg brukte i to år, forbildene Arnhild Lauveng og Trygve Bratteli, og de tusen små hverdagsvalgene som holder bitterheten på avstand.
 
-## Jeg er god nok akkurat som jeg er →
+## [Jeg er god nok akkurat som jeg er →](god-nok.qmd)
 
 Om å slutte å prøve å ligne på A4-naboen, ule som en ulv av glede, og vite dypt inni seg at man er et godt menneske akkurat som man er.
 
-## Ikke-binær og regnbueperson →
+## [Ikke-binær og regnbueperson →](ikke-binr-og-regnbueperson.qmd)
 
 En hurra-artikkel om å leve utenfor tradisjonelle kjønnsbokser, det gratis tilbudet hos Regnbuetelefonen, og hvorfor ulikheter bringer farger inn i livet.
 
-## Godt lest →
+## [Godt lest →](godt-lest.qmd)
 
 Fem bøker som forandret hvordan jeg forstår hjernen, vanene, selvmedfølelse og frihet – de fleste kan lånes helt gratis på biblioteket.
 
-Vil du lese videre? Ta en titt på Forstå hjernen, Verktøy, eller gå tilbake til Forsiden.
+Vil du lese videre? Ta en titt på [Forstå hjernen](forstaa-hjernen.qmd), [Verktøy](verktoey.qmd), eller gå tilbake til [Forsiden](index.qmd).

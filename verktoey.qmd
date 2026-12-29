@@ -5,36 +5,36 @@ date: "2026-12-25"
 
 Her finner du de konkrete, utprøvde hverdagsverktøyene mine for selvregulering, søvn, selvtrøst, tilbakefall og selvforskning. Ingenting her er medisinske råd eller en fasit – plukk med deg de bitene som gir deg litt mer ro eller energi, og la resten ligge.
 
-## Operativsystemet (OS 2.0) →
+## [Operativsystemet (OS 2.0) →](operativsystemet.qmd)
 
 De tolv kjernemodulene jeg bruker i hverdagen – fra «Gi 1 og gå videre» og selvvalidering til den sensoriske kriseplanen min.
 
-## Søvn →
+## [Søvn →](soevn.qmd)
 
 Fra mareritt i kaldsvette og ti år på sovemedisiner til god søvn gjennom søvnkurs på Frisklivssentralen, én søvnløs natt under nedtrapping med lege, og Trygg plass i senga.
 
-## Å lære å trøste seg selv →
+## [Å lære å trøste seg selv →](a-lre-a-trste-seg-selv.qmd)
 
 Det viktigste jeg har lært gjennom 15 år i behandling: fem gradvise steg fra kroppsfobi til ekte selvmedfølelse og trygg berøring.
 
-## Musikkterapi →
+## [Musikkterapi →](musikkterapi.qmd)
 
 Om hvordan en fleip på aktivitetshuset vekket en barndomsdrøm – fra skjelvende fingre på første allsang og «Jazzy!» hver gang jeg spilte feil, til en rolig krok før konsert og fem minutter i øynene jeg fortsatt bærer med meg.
 
-## Hvordan jeg lærte å være her og nå →
+## [Hvordan jeg lærte å være her og nå →](her-og-naa.qmd)
 
 Veien ut av den dissosiative «bomullståka» gjennom vinddraker, sanser, trygghet i hver eneste celle, dyr, familie og tunge vekter.
 
-## Jeg vil aldri mer… følelsesregulering →
+## [Jeg vil aldri mer… følelsesregulering →](foelelsesregulering.qmd)
 
 Hva som skjer når nervesystemet treffes av for mange usynlige piler, hvorfor bastante utbrudd er desperat nødkommunikasjon, og kunsten å sitte i ro til stormen går over.
 
-## Tilbakefall og MVG →
+## [Tilbakefall og MVG →](tilbakefall-og-mvg.qmd)
 
 Hvorfor det er skammen – ikke selve fallet – som velter lasset, og hvordan bittesmå steg (Minimum Viable Gain) hjelper meg på beina igjen.
 
-## Bruke KI til å forske på meg selv →
+## [Bruke KI til å forske på meg selv →](bruke-ki-til-aa-forske-paa-meg-selv.qmd)
 
 En jordnær bruksanvisning på hvordan jeg bruker KI som analytisk sparringspartner mellom timene – med kildekritikk, personvern og en ekte behandler som fasit i bakhånd.
 
-Vil du lese videre? Ta en titt på Studier & vaner, Forstå hjernen, eller gå tilbake til Forsiden.
+Vil du lese videre? Ta en titt på [Studier & vaner](studier-og-vaner.qmd), [Forstå hjernen](forstaa-hjernen.qmd), eller gå tilbake til [Forsiden](index.qmd).
