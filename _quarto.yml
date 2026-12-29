@@ -10,24 +10,30 @@ website:
   navbar:
     left:
       - href: index.qmd
-        text: Hjem
-      - href: operativsystemet.qmd
-        text: Operativsystemet
-      - href: den-trygge-sirkelen.qmd
-        text: Den trygge sirkelen
-      - href: about-2.qmd
-        text: Om meg
+        text: "Hjem"
+      - href: forstaa-hjernen.qmd
+        text: "Forstå hjernen"
+      - href: verktoey.qmd
+        text: "Verktøy"
+      - href: studier-og-vaner.qmd
+        text: "Studier & Vaner"
+      - href: relasjoner.qmd
+        text: "Relasjoner"
+      - href: min-reise-1.qmd
+        text: "Min reise"
+      - href: om-glede.qmd
+        text: "Om & Glede"
   sidebar:
     style: "docked"
     search: true
     collapse-level: 1
     contents:
       - href: index.qmd
-        text: Hjem
+        text: "Hjem"
       - href: operativsystemet.qmd
-        text: Operativsystem 2.0
+        text: "Operativsystem 2.0"
       - href: den-trygge-sirkelen.qmd
-        text: Den trygge sirkelen
+        text: "Den trygge sirkelen"
       - section: "Forstå hjernen"
         href: forstaa-hjernen.qmd
         contents:
@@ -97,13 +103,14 @@ website:
 
 format:
   html:
-    
     theme:
       light: litera
       dark: darkly
     css: styles.css
     toc: true
     toc-title: "På denne siden"
-    include-in-header: 
-      text: <script defer src="https://cloud.umami.is/script.js" data-website-id="d6332e19-8136-4ccc-9dc1-80f9cb400f3b"></script>
+    include-in-header:
+      text: |
+        <script defer src="https://cloud.umami.is/script.js" data-website-id="d6332e19-8136-4ccc-9dc1-80f9cb400f3b"></script>
+
 lang: nb
