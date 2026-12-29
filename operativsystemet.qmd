@@ -3,7 +3,7 @@ title: "Operativsystemet"
 date: "2026-07-21"
 ---
 
-## OperativsysTEM 2.0
+## Operativsystem 2.0
 
 Dette er mitt personlige operativsystem, bygget stein for stein for å håndtere en hverdag med PDA og autisme og ADHD og RSD og DID. Jeg deler ikke dette som medisinske råd, men som den konkrete bruksanvisningen og de hackene jeg bruker hver dag, og som har forandret livet mitt.
 
