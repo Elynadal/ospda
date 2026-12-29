@@ -1,0 +1,4 @@
+/* Litt luftigere linjeavstand for behagelig lesing av lange tekster */
+body {
+  line-height: 1.75;
+}
