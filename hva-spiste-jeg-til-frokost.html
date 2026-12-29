@@ -78,6 +78,7 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Søk"
   }
 }</script>
+<script defer="" src="https://cloud.umami.is/script.js" data-website-id="d6332e19-8136-4ccc-9dc1-80f9cb400f3b"></script>
 
 
 <link rel="stylesheet" href="styles.css">
@@ -865,7 +866,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/Elynadal\.github\.io\/ospda\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
