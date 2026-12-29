@@ -47,3 +47,10 @@ body {
 #quarto-margin-sidebar {
   background-color: #FAF7F2;
 }
+
+/* Overstyrer Quartos egen ID-regel (#title-block-header) og skjuler datoene på alle sider */
+#title-block-header.quarto-title-block.default .quarto-title-meta,
+#title-block-header .quarto-title-meta,
+.quarto-title-meta {
+  display: none !important;
+}
