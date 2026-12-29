@@ -5,7 +5,7 @@ project:
 
 website:
   title: "Operativsystem PDA"
-  site-url: https://www.ospda.com
+  site-url: https://ospda.com
   search: true
   navbar:
     left:
