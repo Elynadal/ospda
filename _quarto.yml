@@ -7,6 +7,11 @@ website:
   title: "Operativsystem PDA"
   site-url: https://ospda.com
   search: true
+  open-graph:
+    locale: nb_NO
+    site-name: "Operativsystem PDA"
+  twitter-card:
+    card-style: summary_large_image
   navbar:
     left:
       - href: index.qmd
@@ -24,7 +29,7 @@ website:
       - href: om-glede.qmd
         text: "Om & Glede"
   sidebar:
-    style: "docked"
+    style: "floating"
     search: true
     collapse-level: 1
     contents:
@@ -104,8 +109,8 @@ website:
 format:
   html:
     theme:
-      light: litera
       dark: darkly
+      light: litera
     css: styles.css
     toc: true
     toc-title: "På denne siden"
