@@ -46,23 +46,23 @@ website:
           - elektroner-og-iteratorer.qmd
           - hukommelse-og-mestring.qmd
           - hva-spiste-jeg-til-frokost.qmd
-          - nevroplastisitet.qmd
           - trass-eller-utholdenhet.qmd
           - dunning-kruger-effekten.qmd
           - ansiktsblindhet-og-afantasi.qmd
           - aa-leve-med-did.qmd
           - rsd.qmd
+          - autistisk-glede.qmd
+          - forsvarsmessig-avstandstaking.qmd
       - section: "Verktøy"
         href: verktoey.qmd
         contents:
           - a-lre-a-trste-seg-selv.qmd
           - foelelsesregulering.qmd
           - her-og-naa.qmd
-          - hack-mot-gruing.qmd
           - bruke-ki-til-aa-forske-paa-meg-selv.qmd
           - soevn.qmd
           - musikkterapi.qmd
-          - mindset-og-resiliens.qmd
+          - tilbakefall-og-mvg.qmd
       - section: "Studier & Vaner"
         href: studier-og-vaner.qmd
         contents:
@@ -70,7 +70,9 @@ website:
           - studieteknikk-sir.qmd
           - muntlig-eksamen-med-angst.qmd
           - skriftlig-eksamen-og-viljestyrke.qmd
-          - tilbakefall-og-mvg.qmd
+          - nevroplastisitet.qmd
+          - hack-mot-gruing.qmd
+          - mindset-og-resiliens.qmd
       - section: "Relasjoner"
         href: relasjoner.qmd
         contents:
@@ -78,8 +80,9 @@ website:
           - eksperten.qmd
           - livsreiser-og-grenser.qmd
           - daarlige-forhold.qmd
-          - forsvarsmessig-avstandstaking.qmd
           - aa-bli-sett.qmd
+          - aa-faa-en-stemme.qmd
+          - hap.qmd
       - section: "Min reise"
         href: min-reise-1.qmd
         contents:
@@ -89,14 +92,11 @@ website:
           - provokativ-behandling.qmd
           - ansvar-for-eget-liv.qmd
           - offermentalitet.qmd
-          - aa-faa-en-stemme.qmd
-          - hap.qmd
       - section: "Om & Glede"
         href: om-glede.qmd
         contents:
           - about-2.qmd
           - a-dyrke-det-gode.qmd
-          - autistisk-glede.qmd
           - god-nok.qmd
           - ikke-binr-og-regnbueperson.qmd
           - godt-lest.qmd
