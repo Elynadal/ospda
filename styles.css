@@ -1,54 +1,366 @@
-/* Litt luftigere linjeavstand for behagelig lesing av lange tekster */
+/* === OPERATIVSYSTEM PDA: GLAD & DUST SOLNEDGANG (ORANSJE & LILLA) === */
+
+/* Behagelig linjeavstand for lange tekster */
 body {
   line-height: 1.75;
 }
 
-/* Knall oransje lenker i hovedinnholdet på alle sider */
-main a,
-article a,
-.quarto-title-meta a {
-  color: #FF5500;
+/* --- LYS MODUS (Dust fersken, myk syrin & varmt papir) --- */
+body.quarto-light {
+  background: linear-gradient(135deg, #FFF0E3 0%, #F7ECFF 52%, #FFF5EA 100%);
+  background-attachment: fixed;
+  color: #2C2233;
+}
+
+body.quarto-light main.content {
+  background-color: rgba(255, 253, 250, 0.94);
+  padding: 2.3rem 2.7rem;
+  border-radius: 16px;
+  border: 1px solid rgba(154, 92, 198, 0.15);
+  box-shadow: 0 8px 28px rgba(96, 48, 128, 0.08);
+  margin-top: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+body.quarto-light h1,
+body.quarto-light h2 {
+  color: #643091;
+}
+
+body.quarto-light h3 {
+  color: #C8531B;
+}
+
+/* --- MØRK MODUS (Lun plomme-kveld, varm aprikos & syrin) --- */
+body.quarto-dark {
+  background: linear-gradient(135deg, #1B1328 0%, #271836 52%, #2E1C28 100%);
+  background-attachment: fixed;
+  color: #F4EEF8;
+}
+
+body.quarto-dark main.content {
+  background-color: rgba(37, 26, 52, 0.90);
+  padding: 2.3rem 2.7rem;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 179, 126, 0.16);
+  box-shadow: 0 8px 28px rgba(10, 5, 20, 0.42);
+  margin-top: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+body.quarto-dark h1,
+body.quarto-dark h2 {
+  color: #FFB37E;
+}
+
+body.quarto-dark h3 {
+  color: #D9B6F9;
+}
+
+/* Litt smalere innvendige marger på mobil */
+@media (max-width: 768px) {
+  main.content {
+    padding: 1.45rem 1.25rem !important;
+    border-radius: 10px !important;
+  }
+}
+
+/* Fin innramming av bilder og sitatbokser i teksten */
+main.content img {
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(68, 32, 92, 0.18);
+  margin-top: 0.8rem;
+  margin-bottom: 1.5rem;
+}
+
+body.quarto-light main.content blockquote {
+  border-left: 4px solid #8A4FBF;
+  background-color: rgba(255, 236, 222, 0.58);
+  padding: 0.9rem 1.25rem;
+  border-radius: 0 10px 10px 0;
+  color: #3B2D47;
+}
+
+body.quarto-dark main.content blockquote {
+  border-left: 4px solid #FF9955;
+  background-color: rgba(196, 154, 255, 0.10);
+  padding: 0.9rem 1.25rem;
+  border-radius: 0 10px 10px 0;
+  color: #EAE0F2;
+}
+
+/* === GLAD, DUST SOLNEDGANGS-HEADER (LILLA TIL VARM ORANSJE) === */
+body.quarto-light .navbar,
+body.quarto-dark .navbar {
+  background-color: #6D3D99 !important;
+  background-image: linear-gradient(120deg, #6D3D99 0%, #A94F82 52%, #D46534 100%) !important;
+  min-height: 78px;
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid rgba(255, 226, 184, 0.35);
+  box-shadow: 0 4px 18px rgba(72, 28, 92, 0.24);
+}
+
+.navbar-brand,
+.navbar-title {
+  color: #FFFFFF !important;
+  font-weight: 700;
+  letter-spacing: 0.015em;
+  text-shadow: 0 2px 6px rgba(45, 16, 62, 0.45);
+}
+
+.navbar-nav .nav-link {
+  color: rgba(255, 252, 248, 0.95) !important;
+  font-weight: 500;
+  text-shadow: 0 1px 4px rgba(45, 16, 62, 0.45);
+  transition: color 0.2s ease, text-shadow 0.2s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: #FFE4A3 !important;
+  text-shadow: 0 0 10px rgba(255, 214, 138, 0.65), 0 1px 3px rgba(45, 16, 62, 0.5);
+}
+
+/* Hold søkeikon, lys/mørk-bryter og mobilmeny-knapp lyse og tydelige */
+.navbar .quarto-navbar-tools .quarto-navigation-tool,
+.navbar .aa-DetachedSearchButton,
+.navbar .aa-DetachedSearchButtonIcon,
+.navbar .quarto-color-scheme-toggle {
+  color: #FFFFFF !important;
+}
+
+.navbar-toggler {
+  border-color: rgba(255, 255, 255, 0.6) !important;
+}
+
+.navbar-toggler-icon {
+  filter: brightness(0) invert(1);
+}
+
+/* === TEKST OVER LYS/MØRK-KNAPPEN I HEADEREN === */
+.navbar .quarto-color-scheme-toggle {
+  display: inline-flex !important;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  text-decoration: none !important;
+  line-height: 1.1;
+}
+
+.navbar .quarto-color-scheme-toggle::before {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #FFFFFF;
+  white-space: nowrap;
+  text-shadow: 0 1px 4px rgba(45, 16, 62, 0.65);
+}
+
+body.quarto-light .navbar .quarto-color-scheme-toggle::before {
+  content: "Mørk modus";
+}
+
+body.quarto-dark .navbar .quarto-color-scheme-toggle::before {
+  content: "Lys modus";
+}
+
+/* === GLADE LENKEFARGER (ORANSJE MED LILLA HOVER) === */
+body.quarto-light main a,
+body.quarto-light article a {
+  color: #E05310;
   text-decoration: underline;
   text-decoration-thickness: 1.5px;
   text-underline-offset: 3px;
+  text-decoration-color: rgba(224, 83, 16, 0.45);
   font-weight: 500;
-  transition: color 0.15s ease;
+  transition: color 0.15s ease, text-decoration-color 0.15s ease;
 }
 
-/* Litt dypere oransje når leseren holder musepekeren over lenken */
-main a:hover,
-article a:hover,
-.quarto-title-meta a:hover {
-  color: #CC3700;
+body.quarto-light main a:hover,
+body.quarto-light article a:hover {
+  color: #7B3FA0;
+  text-decoration-color: #7B3FA0;
+  text-decoration-thickness: 2px;
+}
+
+body.quarto-dark main a,
+body.quarto-dark article a {
+  color: #FF9955;
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+  text-decoration-color: rgba(255, 153, 85, 0.5);
+  font-weight: 500;
+  transition: color 0.15s ease, text-decoration-color 0.15s ease;
+}
+
+body.quarto-dark main a:hover,
+body.quarto-dark article a:hover {
+  color: #E0B8FF;
+  text-decoration-color: #E0B8FF;
   text-decoration-thickness: 2px;
 }
 
 /* Tydelig ramme ved tastaturnavigasjon (god tilgjengelighet) */
 main a:focus-visible,
-article a:focus-visible {
-  outline: 2px solid #FF5500;
+article a:focus-visible,
+#quarto-sidebar a:focus-visible,
+#quarto-margin-sidebar a:focus-visible {
+  outline: 2px solid #FF7A29;
   outline-offset: 2px;
-  border-radius: 2px;
+  border-radius: 4px;
 }
 
-/* Myk, varm bakgrunn og behagelig tekstfarge på hele nettstedet */
-:root {
-  --bs-body-bg: #FAF7F2;
-  --bs-body-color: #262422;
+/* === SYMMETRISKE PASTELLKORT (VENSTREMENY OG "PÅ DENNE SIDEN") === */
+body.quarto-dark #quarto-sidebar,
+body.quarto-light #quarto-sidebar,
+body.quarto-dark #quarto-margin-sidebar:has(nav[role="doc-toc"] li),
+body.quarto-light #quarto-margin-sidebar:has(nav[role="doc-toc"] li) {
+  background: linear-gradient(160deg, #F3E8FF 0%, #FCEEF4 52%, #FFECE0 100%) !important;
+  color: #2E1E42 !important;
 }
 
-body {
-  background-color: #FAF7F2;
-  color: #262422;
+/* Ekstra luftig og lys variant når hele siden er i lys modus */
+body.quarto-light #quarto-sidebar,
+body.quarto-light #quarto-margin-sidebar:has(nav[role="doc-toc"] li) {
+  background: linear-gradient(160deg, #FAF5FF 0%, #FFF7FA 52%, #FFF3E8 100%) !important;
+  border: 1px solid rgba(138, 79, 191, 0.18);
+  box-shadow: 0 8px 24px rgba(96, 48, 128, 0.08);
 }
 
-/* Sørger for at sidemeny/innholdsfortegnelse glir sømløst inn */
-#quarto-sidebar,
-#quarto-margin-sidebar {
-  background-color: #FAF7F2;
+/* Avrundet, svevende kortform på PC-skjerm med luft under headeren */
+@media (min-width: 992px) {
+  #quarto-sidebar,
+  #quarto-margin-sidebar:has(nav[role="doc-toc"] li) {
+    border-radius: 16px;
+    padding: 1.3rem 1.1rem !important;
+    margin-top: 1.5rem;
+    top: 98px !important;
+    height: fit-content;
+    max-height: calc(100vh - 122px);
+    overflow-y: auto;
+    align-self: start;
+    border: 1px solid rgba(212, 165, 240, 0.45);
+    box-shadow: 0 10px 26px rgba(42, 18, 66, 0.22);
+  }
 }
 
-/* Overstyrer Quartos egen ID-regel (#title-block-header) og skjuler datoene på alle sider */
+/* Ryddig kortform for innholdsfortegnelsen også på mobil/nettbrett */
+@media (max-width: 991.98px) {
+  #quarto-margin-sidebar:has(nav[role="doc-toc"] li) {
+    border-radius: 12px;
+    padding: 1.1rem 1.15rem !important;
+    margin-top: 1rem;
+    margin-bottom: 1.25rem;
+    border: 1px solid rgba(138, 79, 191, 0.26);
+  }
+}
+
+/* Søkefeltet inne i venstremenyen */
+#quarto-sidebar .sidebar-search .aa-DetachedSearchButton,
+#quarto-sidebar .quarto-search-button {
+  background-color: rgba(255, 255, 255, 0.82) !important;
+  color: #4A3363 !important;
+  border: 1px solid rgba(138, 79, 191, 0.28) !important;
+  border-radius: 10px;
+}
+
+/* Lenker og seksjoner i venstremenyen */
+#quarto-sidebar a,
+#quarto-sidebar .sidebar-item-text {
+  color: #2E1E42 !important;
+  font-weight: 500;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+#quarto-sidebar a.sidebar-link {
+  border-radius: 8px;
+  padding: 0.28rem 0.55rem;
+}
+
+#quarto-sidebar .sidebar-item-toggle,
+#quarto-sidebar .sidebar-item-toggle .bi {
+  color: #D95D1E !important;
+}
+
+/* Aktiv side får en glad, myk fersken/oransje markering */
+#quarto-sidebar a.active {
+  background-color: rgba(224, 98, 36, 0.14);
+  font-weight: 700;
+}
+
+#quarto-sidebar a.active,
+#quarto-sidebar a.active .menu-text {
+  color: #C2470E !important;
+}
+
+/* Hover-effekt i myk syrin/lilla */
+#quarto-sidebar a:hover {
+  background-color: rgba(123, 63, 160, 0.12);
+}
+
+#quarto-sidebar a:hover,
+#quarto-sidebar a:hover .menu-text {
+  color: #6B329E !important;
+}
+
+/* Overskrift og lenker i "På denne siden" (høyresiden) */
+#quarto-margin-sidebar #toc-title {
+  color: #643091 !important;
+  font-weight: 700;
+  font-size: 1.05rem;
+  margin-top: 0 !important;
+  margin-bottom: 0.65rem;
+}
+
+body.quarto-dark #quarto-margin-sidebar nav[role="doc-toc"] ul > li > a,
+body.quarto-light #quarto-margin-sidebar nav[role="doc-toc"] ul > li > a {
+  color: #2E1E42 !important;
+  font-weight: 500;
+  border-left: 2px solid rgba(138, 79, 191, 0.26) !important;
+  padding: 0.3rem 0.6rem !important;
+  border-radius: 0 8px 8px 0;
+  transition: background-color 0.2s ease, color 0.2s ease, border-left-color 0.2s ease;
+}
+
+body.quarto-dark #quarto-margin-sidebar nav[role="doc-toc"] ul > li > a.active,
+body.quarto-light #quarto-margin-sidebar nav[role="doc-toc"] ul > li > a.active {
+  background-color: rgba(224, 98, 36, 0.14);
+  color: #C2470E !important;
+  border-left-color: #E05E1F !important;
+  font-weight: 700;
+}
+
+body.quarto-dark #quarto-margin-sidebar nav[role="doc-toc"] ul > li > a:hover,
+body.quarto-light #quarto-margin-sidebar nav[role="doc-toc"] ul > li > a:hover {
+  background-color: rgba(123, 63, 160, 0.12);
+  color: #6B329E !important;
+  border-left-color: #7B3FA0 !important;
+}
+
+/* === BUNNTEKST (FOOTER) SOM MATCHER BEGGE TEMAER === */
+body.quarto-light footer.footer {
+  background-color: rgba(255, 252, 249, 0.80);
+  color: #4A3859;
+  border-top: 1px solid rgba(138, 79, 191, 0.18);
+}
+
+body.quarto-dark footer.footer {
+  background-color: rgba(27, 19, 40, 0.88);
+  color: #CFC0DC;
+  border-top: 1px solid rgba(255, 179, 126, 0.18);
+}
+
+body.quarto-light footer.footer a {
+  color: #C2470E;
+}
+
+body.quarto-dark footer.footer a {
+  color: #FF9955;
+}
+
+/* === SKJUL DATO- OG FORFATTERMETADATA ØVERST PÅ SIDENE === */
 #title-block-header.quarto-title-block.default .quarto-title-meta,
 #title-block-header .quarto-title-meta,
 .quarto-title-meta {
