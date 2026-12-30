@@ -75,7 +75,7 @@ Jeg har også lært meg å stryke meg selv på huden og gi meg sommerfuglklemmer
 
 Men av alt jeg har lært, er kanskje evnen til å trøste meg selv det viktigste. Og jeg tror at det kommer fra mindfulness.
 
-Jeg har skrevet om Å lære å trøste seg selv her.
+Jeg har skrevet om [Å lære å trøste seg selv her](a-lre-a-trste-seg-selv.qmd).
 
 ## Modul 7: Bruk kriseplanen
 
@@ -107,7 +107,7 @@ Hvis man har et problem eller kanskje kvier seg for noe, så skriver man i 20 mi
 
 Jeg har brukt dette til å løse store problemer for meg selv. Etter å ha sett hvordan fremtidige meg mestret en hverdag jeg hadde helt hetta for, falt jeg helt til ro.
 
-Jeg viser hvordan jeg bruker denne i praksis her på Hack mot gruing.
+Jeg viser hvordan jeg bruker denne i praksis her på [Hack mot gruing](hack-mot-gruing.qmd).
 
 ## Modul 9: Valider deg selv ofte
 

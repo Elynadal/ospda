@@ -23,7 +23,7 @@ Det er ganske utrolig at hjernen min har ufattelig sterke beskyttelsesmekanismer
 
 ## Listehjerne og iteratorhjerne
 
-I tillegg som jeg har skrevet om i en annen artikkel, Elektroner og iteratorer, har jeg en iteratorhjerne. Jeg vet ikke om dette er DID, autisme eller ADHD, eller om det skyldes andre ting. Men jeg er overbevist om at det er flere enn meg som har det. Dette blir litt gjentakelse for de som har lest den artikkelen men jeg skal forklare det en gang til her.
+I tillegg som jeg har skrevet om i en annen artikkel, [Elektroner og iteratorer](elektroner-og-iteratorer.qmd), har jeg en iteratorhjerne. Jeg vet ikke om dette er DID, autisme eller ADHD, eller om det skyldes andre ting. Men jeg er overbevist om at det er flere enn meg som har det. Dette blir litt gjentakelse for de som har lest den artikkelen men jeg skal forklare det en gang til her.
 
 I programmering bruker man vanligvis en liste. For eksempel "1, 2, 3" hvor man har tilgang til alle tre tallene på en gang. Jeg kan hente ut hvilket som helst av disse tallene når jeg vil, for datamaskinen har oversikt over hele lista på en gang. Dette er min metafor på en "vanlig" hjerne. En listehjerne.
 
@@ -71,4 +71,4 @@ Grunnen til at jeg ikke blir det minste bekymret over ett av tjue riktige på en
 
 Jeg vet ikke om noen andre kan kjenne seg igjen i dette, men jeg ville skrive dette i tilfelle noen andre har liknende hjerne som meg og også har vært bekymret. En iteratorhjerne er en styrke og jeg er veldig takknemlig for den. Jeg trenger ikke å huske tjue ting på en gang. Det holder med en og en ting. Og jeg trenger faktisk ikke å huske alle detaljer fra i går eller forrige uke eller julaftener eller bursdager. Jeg trenger bare påminnere så hentes det opp fra hukommelsen en og en ting. Så jeg er veldig glad i meg selv akkurat som jeg er, selv om jeg har et litt annet operativsystem enn det som er normalt.
 
-Man kan lese mer om dette på Hva spiste jeg til frokost? eller hvordan jeg lærte meg til å være Her og nå.
+Man kan lese mer om dette på [Hva spiste jeg til frokost?](hva-spiste-jeg-til-frokost.qmd) eller hvordan jeg lærte meg til å være Her og nå.

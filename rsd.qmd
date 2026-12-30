@@ -14,7 +14,7 @@ Fastlegen min tok opp google og snakket om noe jeg aldri hadde hørt om, hun goo
 
 Det tok kanskje to måneder før jeg ble nysgjerrig nok til å selv google RSD. Og først forstod jeg ingenting av det som stod, jeg syntes symptomene var vanskelig forklart. Så jeg måtte bruke Gemini til å oversette fagspråket til et språk jeg forstår, og plutselig falt enda flere brikker på plass over hele livet mitt.
 
-Jeg kommer aldri til å få en offentlig utredning, men jeg er hundre prosent sikker på at jeg har RSD. Bare fordi man ikke får utredning av det offentlige så betyr det ikke at man ikke kan forske på seg selv med KI, som jeg har skrevet om.
+Jeg kommer aldri til å få en offentlig utredning, men jeg er hundre prosent sikker på at jeg har RSD. Bare fordi man ikke får utredning av det offentlige så betyr det ikke at man ikke kan forske på seg selv med KI, som jeg har [skrevet om](bruke-ki-til-aa-forske-paa-meg-selv.qmd).
 
 ## Når noen plutselig slutter å eksistere inni deg
 
@@ -22,7 +22,7 @@ Jeg har hatt RSD hele livet og jeg har alltid blitt voldsomt fornærmet av småt
 
 Jeg blir så fornærmet at selv de næreste menneskene i livet mitt kan bli ikke-eksisterende for meg på et øyeblikk hvis jeg tror de fornærmer meg. Før jeg lærte å si unnskyld og beklage, så har jeg mistet flere verdifulle relasjoner og den angeren må jeg leve med i dag.
 
-Jeg vil fortelle om en situasjon med behandleren min, som jeg gjennom artikkelen Tillit har vist hvor mye betydde for meg helt siden jeg ble kjent med henne. Hun var og er min største omsorgsperson helt fra starten, men på tross for dette så frøs jeg henne helt ut av livet mitt for en bagatell enda det betydde at jeg i praksis ikke hadde noen. Dette viser hvor alvorlig og hemmende RSD kan være, for jeg gjør ikke dette med vilje. Det er noe som bare skjer når jeg blir alvorlig fornærmet og tror nære personer ikke bryr seg.
+Jeg vil fortelle om en situasjon med behandleren min, som jeg gjennom artikkelen [Tillit](tillit.qmd) har vist hvor mye betydde for meg helt siden jeg ble kjent med henne. Hun var og er min største omsorgsperson helt fra starten, men på tross for dette så frøs jeg henne helt ut av livet mitt for en bagatell enda det betydde at jeg i praksis ikke hadde noen. Dette viser hvor alvorlig og hemmende RSD kan være, for jeg gjør ikke dette med vilje. Det er noe som bare skjer når jeg blir alvorlig fornærmet og tror nære personer ikke bryr seg.
 
 ## Plystringen på terrassen og et helt år i stillhet
 
@@ -68,7 +68,7 @@ I dag takler jeg hvis hun himler litt med øynene eller sier noe som jeg blir li
 
 Jeg kan fortsatt i dag reagere voldsomt hvis jeg blir ordentlig såret, og jeg kommer til å ha RSD resten av livet. Men i dag har jeg lært meg å ganske fort oppsøke personen og gi en god unnskyldning. Dette skjer med både nær familie og venner. For jeg blir bare voldsomt såret hvis jeg tror at noen ikke bryr seg om meg. Men jeg vil ikke miste noen fra livet mitt, så det å be om unnskyldning og reparere relasjonen er bortsett fra å trøste meg selv noe av det viktigste jeg har lært meg.
 
-Noen mirakelkur for RSD har jeg dessverre ikke, bortsett fra å ikke si ting som kan såre andre og som man ikke kan si unnskyld for og sitte i ro som jeg beskriver i Følelsesregulering. Men hacks mot å bli såret og den grusomme følelsen ved et skjevt smil eller en bitteliten provokasjon som treffer feil, det har jeg ikke bortsett fra å trøste seg selv. Jeg kan i dag trøste meg gjennom RSD-sammenbrudd. Det sammen med unnskyldning er kanskje de beste hackene. For det er sjeldent grusomt lenger, jeg trøster meg ut av det ved å stryke meg på armen eller hånda og si at jeg er glad i meg selv og vil meg selv godt. Men av og til fungerer selv ikke det og da er det grusomt. For det føles grusomt når RSD trigger. Man glemmer rett og slett hvor mye den personen betyr for en for man er overbevist om at hen ikke bryr seg på ordentlig. Og man glemmer alt det gode den personen har gjort.
+Noen mirakelkur for RSD har jeg dessverre ikke, bortsett fra å ikke si ting som kan såre andre og som man ikke kan si unnskyld for og sitte i ro som jeg beskriver i [Følelsesregulering](foelelsesregulering.qmd). Men hacks mot å bli såret og den grusomme følelsen ved et skjevt smil eller en bitteliten provokasjon som treffer feil, det har jeg ikke bortsett fra å trøste seg selv. Jeg kan i dag trøste meg gjennom RSD-sammenbrudd. Det sammen med unnskyldning er kanskje de beste hackene. For det er sjeldent grusomt lenger, jeg trøster meg ut av det ved å stryke meg på armen eller hånda og si at jeg er glad i meg selv og vil meg selv godt. Men av og til fungerer selv ikke det og da er det grusomt. For det føles grusomt når RSD trigger. Man glemmer rett og slett hvor mye den personen betyr for en for man er overbevist om at hen ikke bryr seg på ordentlig. Og man glemmer alt det gode den personen har gjort.
 
 Men min RSD har blitt bedre. Jeg sitter mer i ro nå og jeg tåler små provokasjoner. Men det er særlig de fra de menneskene som betyr mest for meg som treffer hardest. Men jeg har også hatt butikker som jeg har nektet å besøke fordi jeg mente at kassadama så litt rart på meg. Men etter en stund så roer det seg og jeg klarer å plukke meg selv opp og dra tilbake og svelge stoltheten min.
 
@@ -78,4 +78,4 @@ Jeg er i hvert fall sjeleglad for at jeg klarte å reparere med behandleren min.
 
 Dette er mitt forsøk på å prøve å beskrive hvordan det er å leve med RSD.
 
-Du kan også lese mer om forholdet til behandleren min i Tillit, hvordan jeg bruker KI i Bruke KI til å forske på meg selv, hvordan jeg rir av stormer i Følelsesregulering, eller gå til Hjem.
+Du kan også lese mer om forholdet til behandleren min i [Tillit](tillit.qmd), hvordan jeg bruker KI i [Bruke KI til å forske på meg selv](bruke-ki-til-aa-forske-paa-meg-selv.qmd), hvordan jeg rir av stormer i [Følelsesregulering](foelelsesregulering.qmd), eller gå til [Hjem](index.qmd).

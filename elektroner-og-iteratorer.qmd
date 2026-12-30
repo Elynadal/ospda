@@ -23,4 +23,4 @@ Og jeg har alltid vært fascinert av elektroner så jeg synes det er litt gøy m
 
 Så jeg fungerer som et elektron og en iterator. Det er egentlig litt gøy og siden jeg ikke har lest om denne sammenligningen før så ville jeg bare skrive om det. For meg hjelper det veldig å finne sånne ting å sammenligne meg med. For det er jo litt gøy å være som et elektron eller en iterator og det hjelper meg i å forstå meg selv.
 
-Man kan lese mer om hvordan jeg beskriver min iteratorhjerne på Hva spiste jeg til frokost? og Hukommelse og mestring.
+Man kan lese mer om hvordan jeg beskriver min iteratorhjerne på [Hva spiste jeg til frokost?](hva-spiste-jeg-til-frokost.qmd) og [Hukommelse og mestring](hukommelse-og-mestring.qmd).

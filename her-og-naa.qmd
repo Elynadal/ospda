@@ -5,7 +5,7 @@ date: "2026-12-02"
 
 ## Hvordan jeg lærte å være her og nå
 
-Jeg ville skrive litt om hvordan jeg lærte meg å være her og nå. For det har vært en forutsetning for at jeg har det bra i dag, og det bygger litt videre på det jeg skrev om i Hukommelse og mestring og Hva spiste jeg til frokost?
+Jeg ville skrive litt om hvordan jeg lærte meg å være her og nå. For det har vært en forutsetning for at jeg har det bra i dag, og det bygger litt videre på det jeg skrev om i [Hukommelse og mestring](hukommelse-og-mestring.qmd) og [Hva spiste jeg til frokost?](hva-spiste-jeg-til-frokost.qmd)
 
 ## Bomullståka og den beskyttende boblen
 

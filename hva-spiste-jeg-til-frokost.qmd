@@ -5,13 +5,13 @@ date: "2026-12-01"
 
 Første gang jeg ble obs på at jeg faktisk ikke husker hva jeg spiste til frokost, så ble jeg helt fortvilet og veldig redd. Og det som deretter skjedde var at jeg fokuserte på det hele dagen lang. Plutselig kom jeg på alt annet som jeg ikke husker i hverdagen og jo mer jeg fokuserte på det, jo mer redd ble jeg og jeg trodde jeg var helt ødelagt.
 
-Denne artikkelen bygger på det jeg skrev om i Hukommelse og mestring så de som er interessert kan gå inn og lese der også.
+Denne artikkelen bygger på det jeg skrev om i [Hukommelse og mestring](hukommelse-og-mestring.qmd) så de som er interessert kan gå inn og lese der også.
 
 ## Når frykten for å glemme tar over hele dagen
 
 Jeg tror veldig sterkt på at det man fokuserer på blir en sannhet. Man programmerer hjernen sin med alt man gjør og tenker i hverdagen. Så når jeg omtrent hver våkne time og hver eneste samtale fokuserte på hvorfor jeg ikke husker hva jeg spiste til frokost eller gårsdagen eller forrige uke eller noenting, så ble jeg selvfølgelig veldig syk. Hvis jeg kan få en eneste person til å slippe litt bekymring rundt akkurat dette, så er det verdt det å skrive denne artikkelen.
 
-For meg ble fokuset mitt hukommelsen min, eller min manglende hukommelse. Som jeg skriver i Hukommelse og mestring trodde jeg at jeg hadde Alzheimers sykdom og hjerneskade. Jeg trodde jeg var ødelagt. Jeg visste ikke at jeg bare rett og slett måtte roe ned og slappe av og fokusere på andre ting og så kom det til å bli bra igjen.
+For meg ble fokuset mitt hukommelsen min, eller min manglende hukommelse. Som jeg skriver i [Hukommelse og mestring](hukommelse-og-mestring.qmd) trodde jeg at jeg hadde Alzheimers sykdom og hjerneskade. Jeg trodde jeg var ødelagt. Jeg visste ikke at jeg bare rett og slett måtte roe ned og slappe av og fokusere på andre ting og så kom det til å bli bra igjen.
 
 Jeg har alltid hatt den hukommelsen jeg har. Om det er DID eller autisme eller ADHD eller noe annet, vet ikke jeg. Men det jeg kan si hundre prosent sikkert, er at når fokuset mitt var på hva jeg spiste til frokost og at jeg ikke husket to timer tidligere, eller hadde en lineær hukommelse av hele dagen så ble jeg mye dårligere. Jeg vet ikke hvor mange år jeg fokuserte på min "dårlige" hukommelse. Men det var mange år, og det gjorde meg veldig redd.
 
@@ -53,4 +53,4 @@ Man må bare være seg selv og ikke være redd om man ikke passer inn i en ferdi
 
 Så jeg husker ikke hva jeg spiste til frokost men det spiller faktisk ingen rolle i det store bildet. For de viktigste tingene, de sitter. Jeg måtte bare slappe litt av rundt det og ikke fokusere på det, for å få det bedre og da husker jeg også automatisk mye mer av det som faktisk betyr noe.
 
-Jeg har også skrevet om min hukommelse i Elektroner og iteratorer og hvordan jeg lærte meg å være her og nå i Her og nå.
+Jeg har også skrevet om min hukommelse i [Elektroner og iteratorer](elektroner-og-iteratorer.qmd) og hvordan jeg lærte meg å være her og nå i [Her og nå](her-og-naa.qmd).

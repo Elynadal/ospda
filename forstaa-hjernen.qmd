@@ -35,7 +35,7 @@ Om «gullfiskhukommelse», en intakt database som bare trenger påminnere, og be
 
 ## [Dunning-kruger-effekten og mount stupid →](dunning-kruger-effekten.qmd)
 
-Om Dunning-Kruger-effekten vendt innover mot selvinnsikt – hvordan jeg trodde jeg kjente meg selv lenge før jeg hadde språk for følelser, og hvorfor det å ramle ned fra «Mount Stupid» er startskuddet til ekte utvikling.
+Om [Dunning-Kruger-effekten](dunning-kruger-effekten.qmd) vendt innover mot selvinnsikt – hvordan jeg trodde jeg kjente meg selv lenge før jeg hadde språk for følelser, og hvorfor det å ramle ned fra «Mount Stupid» er startskuddet til ekte utvikling.
 
 ## [Ansiktsblindhet og afantasi →](ansiktsblindhet-og-afantasi.qmd)
 

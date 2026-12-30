@@ -76,4 +76,4 @@ Man må bare tørre å åpne seg opp til noen. Uansett om det er en trygg person
 
 Hvis jeg kan gi ett siste råd til noen i en sånn situasjon, så er det å skrive en liste. Skriv opp alt du husker av stygge ord hen har kalt deg, overtramp, vold, trusler, økonomisk og sosial kontroll. Kanskje du ikke selv skjønner omfanget, men hvis du tør å vise det til en annen trygg person så ser de hele bildet på en måte som du kanskje ikke klarer, fordi du står midt oppi det. Dessuten har du den lista til senere hvis du noen gang begynner å tvile på om det faktisk var så ille.
 
-Du kan lese om Den trygge sirkelen, iteratorhjerne i Hukommelse og mestring eller gå til Hjem.
+Du kan lese om [Den trygge sirkelen](den-trygge-sirkelen.qmd), iteratorhjerne i [Hukommelse og mestring](hukommelse-og-mestring.qmd) eller gå til [Hjem](index.qmd).

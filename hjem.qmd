@@ -17,35 +17,35 @@ Denne siden har etter hvert blitt ganske stor, men det finnes ingen riktig rekke
 
 ## Står du midt i mørket, eller er du helt tom for energi akkurat nå?
 
-Start rolig og uten krav. I Håp skriver jeg om hvordan andre bar håpet for meg i årevis da jeg ikke klarte å tenke én time frem i tid. I Tilbakefall og MVG (Minimum Viable Gain) kan du lese om hvorfor det ikke er fallene som ødelegger fremgangen – og hvorfor bittesmå steg teller. Hvis du kjenner på mye uro eller selvkritikk, kan du også titte på Å lære å trøste seg selv eller Jeg er god nok akkurat som jeg er. Jeg har også skrevet Å bli sett, om hvordan jeg først ble sett i voksen alder.
+Start rolig og uten krav. I [Håp](hap.qmd) skriver jeg om hvordan andre bar håpet for meg i årevis da jeg ikke klarte å tenke én time frem i tid. I [Tilbakefall og MVG (Minimum Viable Gain)](tilbakefall-og-mvg.qmd) kan du lese om hvorfor det ikke er fallene som ødelegger fremgangen – og hvorfor bittesmå steg teller. Hvis du kjenner på mye uro eller selvkritikk, kan du også titte på [Å lære å trøste seg selv](a-lre-a-trste-seg-selv.qmd) eller [Jeg er god nok akkurat som jeg er](god-nok.qmd). Jeg har også skrevet [Å bli sett](aa-bli-sett.qmd), om hvordan jeg først ble sett i voksen alder.
 
-Du kan også lese om hvordan jeg fikk god søvn i Søvn og hvordan jeg fikk gratis musikkterapi gjennom aktivitetshuset i kommunen i Musikkterapi.
+Du kan også lese om hvordan jeg fikk god søvn i [Søvn](soevn.qmd) og hvordan jeg fikk gratis musikkterapi gjennom aktivitetshuset i kommunen i [Musikkterapi](musikkterapi.qmd).
 
-Hvis du vil lese om hvordan man kan gjenkjenne om man er i et dårlig forhold kan man lese Dårlige forhold.
+Hvis du vil lese om hvordan man kan gjenkjenne om man er i et dårlig forhold kan man lese [Dårlige forhold](daarlige-forhold.qmd).
 
 ## Vil du forstå PDA, krav eller en hjerne som ikke føles A4?
 
-Et fint sted å begynne er den gratis, lettleste boka jeg har oversatt, Den trygge sirkelen – den ga meg et helt nytt språk for nervesystemet mitt og er fin også for mennesker uten PDA. Deretter kan du lese Krav om hvorfor personlige forventninger kan slå av en bryter i kroppen, Trass eller utholdenhet om styrken i å ikke gi opp, og Hukommelse og mestring (eller Hva spiste jeg til frokost?) hvis du noen gang har vært redd for at hjernen din er ødelagt.
+Et fint sted å begynne er den gratis, lettleste boka jeg har oversatt, [Den trygge sirkelen](den-trygge-sirkelen.qmd) – den ga meg et helt nytt språk for nervesystemet mitt og er fin også for mennesker uten PDA. Deretter kan du lese [Krav](krav.qmd) om hvorfor personlige forventninger kan slå av en bryter i kroppen, [Trass eller utholdenhet](trass-eller-utholdenhet.qmd) om styrken i å ikke gi opp, og [Hukommelse og mestring](hukommelse-og-mestring.qmd) (eller [Hva spiste jeg til frokost?](hva-spiste-jeg-til-frokost.qmd)) hvis du noen gang har vært redd for at hjernen din er ødelagt.
 
-Du kan også lese om et fenomen hvor jo mindre man vet om et tema, jo mer skråsikker er man i Dunning-Kruger-effekten. Eller hvordan det er å leve med Ansiktsblindhet og afantasi.
+Du kan også lese om et fenomen hvor jo mindre man vet om et tema, jo mer skråsikker er man i [Dunning-Kruger-effekten](dunning-kruger-effekten.qmd). Eller hvordan det er å leve med [Ansiktsblindhet og afantasi](ansiktsblindhet-og-afantasi.qmd).
 
-Jeg har også skrevet om hvordan det er å leve et rolig liv med DID (Dissosiativ identitetsforstyrrelse) og hvordan det er å ha RSD (Rejection Sensitive Disorder).
+Jeg har også skrevet om hvordan det er å leve et rolig liv med [DID (Dissosiativ identitetsforstyrrelse)](aa-leve-med-did.qmd) og hvordan det er å ha [RSD (Rejection Sensitive Disorder)](rsd.qmd).
 
 ## Vil du rett på de konkrete verktøyene og hackene mine?
 
-Hopp rett inn i Operativsystem 2.0, der jeg har samlet de tolv modulene jeg bruker i hverdagen – fra «Gi 1 og gå videre» til kriseplanen min. Du finner også konkrete knep i Jeg vil aldri mer… følelsesregulering, Hvordan jeg lærte å være her og nå, Hack mot gruing, Verktøy mot prokrastinering og Hvordan jeg bruker KI til å forske på meg selv.
+Hopp rett inn i [Operativsystem 2.0](operativsystemet.qmd), der jeg har samlet de tolv modulene jeg bruker i hverdagen – fra «Gi 1 og gå videre» til kriseplanen min. Du finner også konkrete knep i [Jeg vil aldri mer… følelsesregulering](foelelsesregulering.qmd), [Hvordan jeg lærte å være her og nå](her-og-naa.qmd), [Hack mot gruing](hack-mot-gruing.qmd), [Verktøy mot prokrastinering](prokrastinering.qmd) og [Hvordan jeg bruker KI til å forske på meg selv](bruke-ki-til-aa-forske-paa-meg-selv.qmd).
 
 ## Har du vært lenge i psykiatrien, følt deg misforstått eller isolert?
 
-Da er du slett ikke alene. Du kan begynne med Min historie og Hvordan bryte ut av pasientrollen for å se at en bekmørk situasjon faktisk kan snu. I Veien ut av isolasjon deler jeg de konkrete, små grepene som tok meg tilbake til verden, og i Å få en stemme skriver jeg om hvordan skriving gradvis ga meg et språk for meg selv. I Autistisk glede skriver jeg hvordan gleden min i mange år ble misforstått.
+Da er du slett ikke alene. Du kan begynne med [Min historie](min-historie.qmd) og [Hvordan bryte ut av pasientrollen](bryte-ut-av-pasientrollen.qmd) for å se at en bekmørk situasjon faktisk kan snu. I [Veien ut av isolasjon](min-vei.qmd) deler jeg de konkrete, små grepene som tok meg tilbake til verden, og i [Å få en stemme](aa-faa-en-stemme.qmd) skriver jeg om hvordan skriving gradvis ga meg et språk for meg selv. I [Autistisk glede](autistisk-glede.qmd) skriver jeg hvordan gleden min i mange år ble misforstått.
 
 ## Har du overskudd og lyst på påfyll av glede, grenser og livskraft?
 
-Ta en titt på Hvordan jeg dyrker det gode, Livsreiser og grenser, Ikke-binær og regnbueperson eller boktipsene mine under Godt lest.
+Ta en titt på [Hvordan jeg dyrker det gode](a-dyrke-det-gode.qmd), [Livsreiser og grenser](livsreiser-og-grenser.qmd), [Ikke-binær og regnbueperson](ikke-binr-og-regnbueperson.qmd) eller boktipsene mine under [Godt lest](godt-lest.qmd).
 
 ## Er du behandler, fagperson eller pårørende som vil forstå bedre fra innsiden?
 
-Velkommen hit! Hvis du bare skal lese noen tekster for å få et raskt innblikk i hvordan et kravfølsomt nervesystem og langvarig tilfriskning oppleves innenfra, anbefaler jeg å starte med Autistisk glede, Eksperten, Krav, Å få en stemme, Tillit, Å bli sett og Jeg vil aldri mer… følelsesregulering, Dunning-Kruger-effekten eller Ansiktsblindhet og afantasi, Did (Dissosiativ identitetsforstyrrelse), RSD (Rejection Sensitive Disorder) eller Forsvarsmessig avstandstaking.
+Velkommen hit! Hvis du bare skal lese noen tekster for å få et raskt innblikk i hvordan et kravfølsomt nervesystem og langvarig tilfriskning oppleves innenfra, anbefaler jeg å starte med [Autistisk glede](autistisk-glede.qmd), [Eksperten](eksperten.qmd), [Krav](krav.qmd), [Å få en stemme](aa-faa-en-stemme.qmd), [Tillit](tillit.qmd), [Å bli sett](aa-bli-sett.qmd) og [Jeg vil aldri mer… følelsesregulering](foelelsesregulering.qmd), [Dunning-Kruger-effekten](dunning-kruger-effekten.qmd) eller [Ansiktsblindhet og afantasi](ansiktsblindhet-og-afantasi.qmd), [Did (Dissosiativ identitetsforstyrrelse)](aa-leve-med-did.qmd), [RSD (Rejection Sensitive Disorder)](rsd.qmd) eller [Forsvarsmessig avstandstaking](forsvarsmessig-avstandstaking.qmd).
 
 Denne siden er for voksne med PDA, autisme, ADHD, RSD eller Did. Uavhengig av om disse definisjonene står som offisielle diagnoser i en journal eller ikke, beskriver de en høyst reell måte å oppleve verden på . For meg er dette beskrivelser av min nevrologi.
 

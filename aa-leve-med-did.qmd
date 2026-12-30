@@ -14,7 +14,7 @@ Så fikk jeg flere feildiagnoser, og da brydde jeg meg ikke i det hele tatt om d
 
 Så noen år etter i 2015, ga psykologen min på DPS meg en utskrift fra en bok om DID om ulike deler, med ordene "Jeg sier ikke at du har dette."
 
-Som jeg skriver i Mount stupid - Dunning-Kruger-effekten, ble jeg nysgjerrig for dette var enkelt språk og godt forklart. Og jeg kjente meg igjen umiddelbart! Det var ingen ukjente fremmedord.
+Som jeg skriver i [Mount stupid - Dunning-Kruger-effekten](dunning-kruger-effekten.qmd), ble jeg nysgjerrig for dette var enkelt språk og godt forklart. Og jeg kjente meg igjen umiddelbart! Det var ingen ukjente fremmedord.
 
 Så jeg kjøpte bøker og leste alt jeg kom over på nett, og alt jeg snakket om var deler og DID og jeg fikk helt hyperfokus på det. For første gang i livet mitt forstod jeg noe om meg selv.
 
@@ -32,7 +32,7 @@ Andre ganger gråt jeg og husket alle detaljer. Men det er bare ulike deler og u
 
 Noen ganger har jeg tilgang til hele livshistorien min og jeg vet stort sett i dag alltid at jeg har DID og resten av diagnosene mine. Men noen ganger også i dag så dukker det opp deler som ikke er klar over at de har DID. Men det skjer mye mer sjeldent enn før og jeg bytter ganske raskt ut av de delene.
 
-Det hender en sjelden gang at jeg sender behandleren min en gråtkvalt melding om at jeg ikke kjenner meg selv igjen i speilet og at jeg ikke vet hvem jeg er. Men da betrygger hun meg alltid og sier at snart kjenner jeg meg selv igjen på nytt. Jeg må bare vente litt. Og det stemmer alltid. Noen ganger tar det bare ti minutter før jeg bytter til en annen del som er en som fungerer i hverdagen. Heldigvis er det sjeldent i dag at dette skjer, men før skjedde det veldig ofte. Men når jeg har blitt tryggere som jeg beskrev i Tillit og Her og nå så står jeg stødigere i meg selv.
+Det hender en sjelden gang at jeg sender behandleren min en gråtkvalt melding om at jeg ikke kjenner meg selv igjen i speilet og at jeg ikke vet hvem jeg er. Men da betrygger hun meg alltid og sier at snart kjenner jeg meg selv igjen på nytt. Jeg må bare vente litt. Og det stemmer alltid. Noen ganger tar det bare ti minutter før jeg bytter til en annen del som er en som fungerer i hverdagen. Heldigvis er det sjeldent i dag at dette skjer, men før skjedde det veldig ofte. Men når jeg har blitt tryggere som jeg beskrev i [Tillit](tillit.qmd) og [Her og nå](her-og-naa.qmd) så står jeg stødigere i meg selv.
 
 Jeg snakker åpent med behandleren min om min DID og hun får meldinger fra alle mine deler. Men det er ikke noe vi snakker mye om, hun bare betrygger meg med noen få ord og så går jeg videre. Hun gjør aldri noen stor sak ut av det.
 
@@ -40,7 +40,7 @@ Jeg snakker åpent med behandleren min om min DID og hun får meldinger fra alle
 
 For meg er den største forskjellen mellom delene mine emojier. Jeg har en del som heter Kraftpluggen, som jeg tror er en kopi av min sterke og flotte bestefar som oppdro meg når jeg var liten, før han ble syk. Han er en tenåringsdel og representerer nok det ansvaret jeg måtte ta når besteforeldrene mine ble syke. For da måtte jeg være den voksne.
 
-I dag er Kraftpluggen min kilde til glede og energi. Som jeg skriver på Tilbakefall og MVG, så kan jeg smile meg frem til han, og det pleier å fungere. Hans største kjennetegn er et bredt smil 😁 og han sørger for at alt som må gjøres i hverdagen blir gjort, inkludert å holde seg unna ting som røyk. Han tar ansvar og får ting gjort. Han har også tenåringsglede og er full av energi. Han er ofte i hundre og er like entusiastisk over en vanlig middag som eksamensresultat.
+I dag er Kraftpluggen min kilde til glede og energi. Som jeg skriver på [Tilbakefall og MVG](tilbakefall-og-mvg.qmd), så kan jeg smile meg frem til han, og det pleier å fungere. Hans største kjennetegn er et bredt smil 😁 og han sørger for at alt som må gjøres i hverdagen blir gjort, inkludert å holde seg unna ting som røyk. Han tar ansvar og får ting gjort. Han har også tenåringsglede og er full av energi. Han er ofte i hundre og er like entusiastisk over en vanlig middag som eksamensresultat.
 
 Behandleren min lokker av og til han fram. Hun kan spørre mon tro om det er noen som kunne ha hjulpet til nå, hvis jeg er nedfor og lei meg. Og uten unntak, noen timer etter så dukker Kraftpluggen opp og jeg er glad igjen.
 
@@ -50,7 +50,7 @@ En del er jo ikke et helt menneske. Det er bare en del av hele mennesket. Og der
 
 Jeg lagde ikke Kraftpluggen med vilje. Det skjedde automatisk og før 2015 var jeg ikke engang klar over at jeg hadde deler. Jeg hadde aldri tenkt over det. Han ble laget fordi det var nødvendig for at jeg skulle klare meg som liten. Og i dag er det en superkraft å alltid ha han lett tilgjengelig. For det er en ren gledesdel som tar ansvar for det som må gjøres.
 
-Jeg tror jeg er heldig med systemet mitt. Jeg forklarte i Provokativ Behandling hvordan den sinte delen forsvant da jeg satte en grense og avsluttet med min daværende behandler.
+Jeg tror jeg er heldig med systemet mitt. Jeg forklarte i [Provokativ Behandling](provokativ-behandling.qmd) hvordan den sinte delen forsvant da jeg satte en grense og avsluttet med min daværende behandler.
 
 ## Et rolig og ganske kjedelig liv med DID
 
@@ -70,4 +70,4 @@ Jeg vet ikke om dette er en god beskrivelse, men dette er hvordan DID er for meg
 
 Så livet med DID er rett og slett et rolig og ganske kjedelig liv med hobbyer, prosjekter, studier, venner, familie, hunden vår og behandling. Det er ikke noe mer sensasjonspreget enn det.
 
-Du kan også lese om hvordan jeg oppdaget dette i Mount Stupid og selvinnsikt, om DID-hacken min i Tilbakefall og MVG, om veien ut av bomullståka i Her og nå, eller gå til Hjem.
+Du kan også lese om hvordan jeg oppdaget dette i [Mount Stupid og selvinnsikt](dunning-kruger-effekten.qmd), om DID-hacken min i [Tilbakefall og MVG](tilbakefall-og-mvg.qmd), om veien ut av bomullståka i [Her og nå](her-og-naa.qmd), eller gå til [Hjem](index.qmd).
