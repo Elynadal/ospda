@@ -76,17 +76,23 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Søk"
   }
 }</script>
-<script defer="" src="https://cloud.umami.is/script.js" data-website-id="d6332e19-8136-4ccc-9dc1-80f9cb400f3b"></script>
+<script defer="" src="https://cloud.umami.is/script.js" data-website-id="d6332e19-8136-4ccc-9dc1-80f9cb400f3b" data-domains="ospda.com"></script>
 
 
 <link rel="stylesheet" href="styles.css">
 <meta property="og:title" content="Trass eller utholdenhet – Operativsystem PDA">
 <meta property="og:description" content="">
+<meta property="og:image" content="https://ospda.com/images/ospda-forside.jpg">
 <meta property="og:site_name" content="Operativsystem PDA">
 <meta property="og:locale" content="nb_NO">
+<meta property="og:image:alt" content="Operativsystem PDA – verktøy, refleksjoner og livshacks for en nevrodivergent hjerne">
+<meta property="og:image:height" content="900">
+<meta property="og:image:width" content="1600">
 <meta name="twitter:title" content="Trass eller utholdenhet – Operativsystem PDA">
 <meta name="twitter:description" content="">
+<meta name="twitter:image" content="https://ospda.com/images/ospda-forside.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image:alt" content="Operativsystem PDA – verktøy, refleksjoner og livshacks for en nevrodivergent hjerne">
 </head>
 
 <body class="nav-sidebar floating nav-fixed quarto-dark"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
@@ -853,6 +859,24 @@ ul.task-list li input[type="checkbox"] {
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
         var filterRegex = new RegExp("https:\/\/ospda\.com");
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -867,7 +891,15 @@ ul.task-list li input[type="checkbox"] {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+            describeNewWindow(link);
           if (!link.classList.contains('no-external-icon')) {
+            // default icon
+            link.classList.add("external");
           }
         }
       }
