@@ -1,40 +1,79 @@
 ---
 title: "Verktøy"
+description: "Konkrete, utprøvde hverdagsverktøy for selvregulering, søvn, selvtrøst, musikkterapi, tilbakefall og selvforskning med KI."
 date: "2026-12-25"
 ---
 
 Her finner du de konkrete, utprøvde hverdagsverktøyene mine for selvregulering, søvn, selvtrøst, tilbakefall og selvforskning. Ingenting her er medisinske råd eller en fasit – plukk med deg de bitene som gir deg litt mer ro eller energi, og la resten ligge.
 
-## [Operativsystemet (OS 2.0) →](operativsystemet.qmd)
+::: {.artikkel-kort-grid}
+
+::: {.artikkel-kort}
+[Operativsystemet (OS 2.0)](operativsystemet.qmd){.artikkel-tittel}
 
 De tolv kjernemodulene jeg bruker i hverdagen – fra «Gi 1 og gå videre» og selvvalidering til den sensoriske kriseplanen min.
 
-## [Søvn →](soevn.qmd)
+[Les artikkelen →](operativsystemet.qmd){.artikkel-knapp}
+:::
+
+::: {.artikkel-kort}
+[Søvn](soevn.qmd){.artikkel-tittel}
 
 Fra mareritt i kaldsvette og ti år på sovemedisiner til god søvn gjennom søvnkurs på Frisklivssentralen, én søvnløs natt under nedtrapping med lege, og Trygg plass i senga.
 
-## [Å lære å trøste seg selv →](a-lre-a-trste-seg-selv.qmd)
+[Les artikkelen →](soevn.qmd){.artikkel-knapp}
+:::
+
+::: {.artikkel-kort}
+[Å lære å trøste seg selv](a-lre-a-trste-seg-selv.qmd){.artikkel-tittel}
 
 Det viktigste jeg har lært gjennom 15 år i behandling: fem gradvise steg fra kroppsfobi til ekte selvmedfølelse og trygg berøring.
 
-## [Musikkterapi →](musikkterapi.qmd)
+[Les artikkelen →](a-lre-a-trste-seg-selv.qmd){.artikkel-knapp}
+:::
+
+::: {.artikkel-kort}
+[Musikkterapi](musikkterapi.qmd){.artikkel-tittel}
 
 Om hvordan en fleip på aktivitetshuset vekket en barndomsdrøm – fra skjelvende fingre på første allsang og «Jazzy!» hver gang jeg spilte feil, til en rolig krok før konsert og fem minutter i øynene jeg fortsatt bærer med meg.
 
-## [Hvordan jeg lærte å være her og nå →](her-og-naa.qmd)
+[Les artikkelen →](musikkterapi.qmd){.artikkel-knapp}
+:::
+
+::: {.artikkel-kort}
+[Hvordan jeg lærte å være her og nå](her-og-naa.qmd){.artikkel-tittel}
 
 Veien ut av den dissosiative «bomullståka» gjennom vinddraker, sanser, trygghet i hver eneste celle, dyr, familie og tunge vekter.
 
-## [Jeg vil aldri mer… følelsesregulering →](foelelsesregulering.qmd)
+[Les artikkelen →](her-og-naa.qmd){.artikkel-knapp}
+:::
+
+::: {.artikkel-kort}
+[Jeg vil aldri mer… følelsesregulering](foelelsesregulering.qmd){.artikkel-tittel}
 
 Hva som skjer når nervesystemet treffes av for mange usynlige piler, hvorfor bastante utbrudd er desperat nødkommunikasjon, og kunsten å sitte i ro til stormen går over.
 
-## [Tilbakefall og MVG →](tilbakefall-og-mvg.qmd)
+[Les artikkelen →](foelelsesregulering.qmd){.artikkel-knapp}
+:::
+
+::: {.artikkel-kort}
+[Tilbakefall og MVG](tilbakefall-og-mvg.qmd){.artikkel-tittel}
 
 Hvorfor det er skammen – ikke selve fallet – som velter lasset, og hvordan bittesmå steg (Minimum Viable Gain) hjelper meg på beina igjen.
 
-## [Bruke KI til å forske på meg selv →](bruke-ki-til-aa-forske-paa-meg-selv.qmd)
+[Les artikkelen →](tilbakefall-og-mvg.qmd){.artikkel-knapp}
+:::
+
+::: {.artikkel-kort}
+[Bruke KI til å forske på meg selv](bruke-ki-til-aa-forske-paa-meg-selv.qmd){.artikkel-tittel}
 
 En jordnær bruksanvisning på hvordan jeg bruker KI som analytisk sparringspartner mellom timene – med kildekritikk, personvern og en ekte behandler som fasit i bakhånd.
+
+[Les artikkelen →](bruke-ki-til-aa-forske-paa-meg-selv.qmd){.artikkel-knapp}
+:::
+
+:::
+
+---
 
 Vil du lese videre? Ta en titt på [Studier & vaner](studier-og-vaner.qmd), [Forstå hjernen](forstaa-hjernen.qmd), eller gå tilbake til [Forsiden](index.qmd).

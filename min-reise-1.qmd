@@ -1,32 +1,63 @@
 ---
 title: "Min reise"
+description: "Hele buen fra over ti år i den tyngste psykiatrien og full isolasjon, til et selvstendig, aktivt og rikt liv ute i samfunnet – ærlig og uten bitterhet."
 date: "2026-12-25"
 ---
 
 Hele buen fra over ti år i den tyngste psykiatrien og full isolasjon, til et selvstendig, aktivt og rikt liv ute i samfunnet. Ærlig om både det som skar seg og det som virket – helt uten bitterhet.
 
-## [Min historie →](min-historie.qmd)
+::: {.artikkel-kort-grid}
+
+::: {.artikkel-kort}
+[Min historie](min-historie.qmd){.artikkel-tittel}
 
 Ti år der systemet manglet språket for nervesystemet mitt, avslag på utredning fordi jeg fungerer for bra i dag, og det plutselige vendepunktet da merkelappene forsvant.
 
-## [Veien ut av isolasjon (Min vei) →](min-vei.qmd)
+[Les artikkelen →](min-historie.qmd){.artikkel-knapp}
+:::
+
+::: {.artikkel-kort}
+[Veien ut av isolasjon (Min vei)](min-vei.qmd){.artikkel-tittel}
 
 De konkrete små grepene som forandret livet mitt: språktimer på nett, aktivitetshus, pianotimer, Frisklivssentralen, styrketrening, kjøreskole etter tjue år og studier på universitetet.
 
-## [Bryte ut av pasientrollen →](bryte-ut-av-pasientrollen.qmd)
+[Les artikkelen →](min-vei.qmd){.artikkel-knapp}
+:::
+
+::: {.artikkel-kort}
+[Bryte ut av pasientrollen](bryte-ut-av-pasientrollen.qmd){.artikkel-tittel}
 
 Om sykehuspysjene som ble en «pasientuniform», hvordan jeg ubevisst maskerte meg syk på institusjon, og kraften i å flytte ut og bli en ressurs for andre.
 
-## [Provokativ behandling →](provokativ-behandling.qmd)
+[Les artikkelen →](bryte-ut-av-pasientrollen.qmd){.artikkel-knapp}
+:::
+
+::: {.artikkel-kort}
+[Provokativ behandling](provokativ-behandling.qmd){.artikkel-tittel}
 
 En åpen og sammensatt beretning om tre krevende år med utradisjonell behandling, øyeblikket da jeg satte en grense og byttet behandler, og tryggheten i vanlig behandling i dag.
 
-## [Ansvar for eget liv →](ansvar-for-eget-liv.qmd)
+[Les artikkelen →](provokativ-behandling.qmd){.artikkel-knapp}
+:::
+
+::: {.artikkel-kort}
+[Ansvar for eget liv](ansvar-for-eget-liv.qmd){.artikkel-tittel}
 
 Om å ta regien selv og sikte mot én prosent bedre hver dag – selv med 50 prosent risiko for Huntingtons sykdom i bakgrunnen.
 
-## [Offermentalitet →](offermentalitet.qmd)
+[Les artikkelen →](ansvar-for-eget-liv.qmd){.artikkel-knapp}
+:::
+
+::: {.artikkel-kort}
+[Offermentalitet](offermentalitet.qmd){.artikkel-tittel}
 
 Ærlige refleksjoner om forskjellen på å ha vært et offer og å bli værende i offerrollen – og hvorfor det var nøkkelen å skru av den triste musikken og velge livet.
+
+[Les artikkelen →](offermentalitet.qmd){.artikkel-knapp}
+:::
+
+:::
+
+---
 
 Vil du lese videre? Ta en titt på [Relasjoner](relasjoner.qmd), [Om & glede](om-glede.qmd), eller gå tilbake til [Forsiden](index.qmd).

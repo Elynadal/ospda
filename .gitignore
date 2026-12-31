@@ -1,7 +1,10 @@
 .quarto/
 _site/
+**/*.quarto_ipynb
 ospda_komplett.txt
 bygg_ospda.py
-
+lag_ospda_zip.py
+lag_zip.py
+ospda-sjekk.zip
+images_backup/
 /.quarto/
-**/*.quarto_ipynb

@@ -1,11 +1,14 @@
 project:
   type: website
   resources:
+    - images/
     - CNAME
 
 website:
   title: "Operativsystem PDA"
   site-url: https://ospda.com
+  image: images/ospda-forside.jpg
+  image-alt: "Operativsystem PDA – verktøy, refleksjoner og livshacks for en nevrodivergent hjerne"
   search: true
   open-graph:
     locale: nb_NO
@@ -108,6 +111,8 @@ website:
 
 format:
   html:
+    link-external-newwindow: true
+    link-external-icon: true
     theme:
       dark: darkly
       light: litera
@@ -116,6 +121,6 @@ format:
     toc-title: "På denne siden"
     include-in-header:
       text: |
-        <script defer src="https://cloud.umami.is/script.js" data-website-id="d6332e19-8136-4ccc-9dc1-80f9cb400f3b"></script>
+        <script defer src="https://cloud.umami.is/script.js" data-website-id="d6332e19-8136-4ccc-9dc1-80f9cb400f3b" data-domains="ospda.com"></script>
 
 lang: nb

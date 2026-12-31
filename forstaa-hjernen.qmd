@@ -1,56 +1,111 @@
 ---
 title: "Forstå hjernen"
+description: "Tekster om hvordan en nevrodivergent og kravfølsom hjerne oppleves fra innsiden – om PDA, krav, autistisk glede, hukommelse, afantasi, DID og RSD uten skam."
 date: "2026-12-25"
 ---
 
 Her har jeg samlet tekstene mine om hvordan en nevrodivergent og kravfølsom hjerne oppleves fra innsiden – uten skam, uten A4-mal og med et språk som faktisk gir mening. Du trenger ikke lese alt eller følge noen bestemt rekkefølge – bare klikk deg inn på det som gjør deg nysgjerrig i dag.
 
-## [Den trygge sirkelen →](den-trygge-sirkelen.qmd)
+::: {.artikkel-kort-grid}
+
+::: {.artikkel-kort}
+[Den trygge sirkelen](den-trygge-sirkelen.qmd){.artikkel-tittel}
 
 Gratis, lettlest 42-siders bok jeg har oversatt til norsk fra PDA Safe Circle. Den ga meg et helt nytt språk for nervesystemet mitt, og er fin også for mennesker uten PDA.
 
-## [Krav →](krav.qmd)
+[Les artikkelen →](den-trygge-sirkelen.qmd){.artikkel-knapp}
+:::
+
+::: {.artikkel-kort}
+[Krav](krav.qmd){.artikkel-tittel}
 
 Hvorfor selvvalgte ytre krav ofte går greit, mens helt velmente personlige forventninger kan slå av en bryter i kroppen – og hvordan behandleren min jobber rundt det.
 
-## [Trass eller utholdenhet →](trass-eller-utholdenhet.qmd)
+[Les artikkelen →](krav.qmd){.artikkel-knapp}
+:::
+
+::: {.artikkel-kort}
+[Trass eller utholdenhet](trass-eller-utholdenhet.qmd){.artikkel-tittel}
 
 Om hvor mye ord betyr, og hvordan egenskapen mange stempler som «trass» i virkeligheten har vært en livreddende utholdenhet.
 
-## [Autistisk glede →](autistisk-glede.qmd)
+[Les artikkelen →](trass-eller-utholdenhet.qmd){.artikkel-knapp}
+:::
+
+::: {.artikkel-kort}
+[Autistisk glede](autistisk-glede.qmd){.artikkel-tittel}
 
 Om uhemmet, barnlig livsglede som en superkraft i hverdagen – og hvor vondt det er når ekte begeistring blir misforstått som sykdom.
 
-## [Elektroner og iteratorer →](elektroner-og-iteratorer.qmd)
+[Les artikkelen →](autistisk-glede.qmd){.artikkel-knapp}
+:::
+
+::: {.artikkel-kort}
+[Elektroner og iteratorer](elektroner-og-iteratorer.qmd){.artikkel-tittel}
 
 Hvorfor PDA ligner et elektron som nekter å presses inn i en boks, og hvordan programmering ga meg metaforen iteratorhjerne.
 
-## [Hukommelse og mestring →](hukommelse-og-mestring.qmd)
+[Les artikkelen →](elektroner-og-iteratorer.qmd){.artikkel-knapp}
+:::
+
+::: {.artikkel-kort}
+[Hukommelse og mestring](hukommelse-og-mestring.qmd){.artikkel-tittel}
 
 Førti år med frykt for å være ødelagt, 1 av 20 riktige på en minnetest – og hvorfor en hjerne som lærer én og én ting i dybden likevel mestrer realfag.
 
-## [Hva spiste jeg til frokost? →](hva-spiste-jeg-til-frokost.qmd)
+[Les artikkelen →](hukommelse-og-mestring.qmd){.artikkel-knapp}
+:::
+
+::: {.artikkel-kort}
+[Hva spiste jeg til frokost?](hva-spiste-jeg-til-frokost.qmd){.artikkel-tittel}
 
 Om «gullfiskhukommelse», en intakt database som bare trenger påminnere, og befrielsen i å slutte å få panikk over det man glemmer.
 
-## [Dunning-kruger-effekten og mount stupid →](dunning-kruger-effekten.qmd)
+[Les artikkelen →](hva-spiste-jeg-til-frokost.qmd){.artikkel-knapp}
+:::
 
-Om [Dunning-Kruger-effekten](dunning-kruger-effekten.qmd) vendt innover mot selvinnsikt – hvordan jeg trodde jeg kjente meg selv lenge før jeg hadde språk for følelser, og hvorfor det å ramle ned fra «Mount Stupid» er startskuddet til ekte utvikling.
+::: {.artikkel-kort}
+[Dunning-Kruger-effekten og Mount Stupid](dunning-kruger-effekten.qmd){.artikkel-tittel}
 
-## [Ansiktsblindhet og afantasi →](ansiktsblindhet-og-afantasi.qmd)
+Om Dunning-Kruger-effekten vendt innover mot selvinnsikt – hvordan jeg trodde jeg kjente meg selv lenge før jeg hadde språk for følelser, og hvorfor det å ramle ned fra «Mount Stupid» er startskuddet til ekte utvikling.
+
+[Les artikkelen →](dunning-kruger-effekten.qmd){.artikkel-knapp}
+:::
+
+::: {.artikkel-kort}
+[Ansiktsblindhet og afantasi](ansiktsblindhet-og-afantasi.qmd){.artikkel-tittel}
 
 Om prosopagnosi og afantasi innenfra – fra en grov skisse av et eple, tårer etter frisørtimen og tre måneder før jeg kjente igjen behandleren min på kafé, til hvorfor øynene, smilet og energien til et menneske betyr alt.
 
-## [Forsvarsmessig avstandstaking →](forsvarsmessig-avstandstaking.qmd)
+[Les artikkelen →](ansiktsblindhet-og-afantasi.qmd){.artikkel-knapp}
+:::
+
+::: {.artikkel-kort}
+[Forsvarsmessig avstandstaking](forsvarsmessig-avstandstaking.qmd){.artikkel-tittel}
 
 Om hvordan egen usikkerhet kan få oss til å skyve bort andre som strever og tro at vi er «for friske» for hjelp – fra å blånekte for angst og aktivitetshus i årevis, til å oppdage at menneskeverd ikke måles i funksjonsevne.
 
-## [Å leve godt med did i hverdagen →](aa-leve-med-did.qmd)
+[Les artikkelen →](forsvarsmessig-avstandstaking.qmd){.artikkel-knapp}
+:::
+
+::: {.artikkel-kort}
+[Å leve godt med DID i hverdagen](aa-leve-med-did.qmd){.artikkel-tittel}
 
 Hvordan dissosiativ identitetsforstyrrelse faktisk oppleves i en velfungerende hverdag – langt unna Netflix og sirkuskunster. Om murer mellom rom i hjernen, tenåringsdelen Kraftpluggen med det brede smilet, og hvorfor man ikke trenger å telle deler for å være ett helt menneske.
 
-## [RSD - ekstrem følsomhet for opplevd avvisning →](rsd.qmd)
+[Les artikkelen →](aa-leve-med-did.qmd){.artikkel-knapp}
+:::
+
+::: {.artikkel-kort}
+[RSD – ekstrem følsomhet for opplevd avvisning](rsd.qmd){.artikkel-tittel}
 
 Om hvordan et gjesp, et skjevt smil eller følelsen av at noen ikke bryr seg kan få selv din nærmeste omsorgsperson til å «slutte å eksistere» inni deg på et sekund – og hvorfor det å tørre å si unnskyld på ordentlig ble nøkkelen til å reparere og beholde gode mennesker.
+
+[Les artikkelen →](rsd.qmd){.artikkel-knapp}
+:::
+
+:::
+
+---
 
 Vil du lese videre? Ta en titt på [Verktøy](verktoey.qmd), [Studier & vaner](studier-og-vaner.qmd), eller gå tilbake til [Forsiden](index.qmd).

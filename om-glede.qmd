@@ -1,28 +1,55 @@
 ---
 title: "Om & Glede"
+description: "Hvem som står bak Operativsystem PDA, verdiene jeg styrer livet etter, hvordan jeg dyrker det gode, regnbuestolthet og boktipsene mine."
 date: "2026-12-25"
 ---
 
 Hvem som står bak Operativsystem PDA, verdiene jeg styrer livet etter, retten til å ikke være A4 i en A4-verden, og bøkene som forandret hvordan jeg forstår meg selv.
 
-## [Om meg →](about-2.qmd)
+::: {.artikkel-kort-grid}
+
+::: {.artikkel-kort}
+[Om meg](about-2.qmd){.artikkel-tittel}
 
 Kort om mennesket bak siden, superkreftene i et massivt driv for autonomi, og mottoet mitt: framskritt, aldri perfeksjon.
 
-## [Hvordan jeg dyrker det gode →](a-dyrke-det-gode.qmd)
+[Les artikkelen →](about-2.qmd){.artikkel-knapp}
+:::
+
+::: {.artikkel-kort}
+[Hvordan jeg dyrker det gode](a-dyrke-det-gode.qmd){.artikkel-tittel}
 
 Gledesboksen jeg brukte i to år, forbildene Arnhild Lauveng og Trygve Bratteli, og de tusen små hverdagsvalgene som holder bitterheten på avstand.
 
-## [Jeg er god nok akkurat som jeg er →](god-nok.qmd)
+[Les artikkelen →](a-dyrke-det-gode.qmd){.artikkel-knapp}
+:::
+
+::: {.artikkel-kort}
+[Jeg er god nok akkurat som jeg er](god-nok.qmd){.artikkel-tittel}
 
 Om å slutte å prøve å ligne på A4-naboen, ule som en ulv av glede, og vite dypt inni seg at man er et godt menneske akkurat som man er.
 
-## [Ikke-binær og regnbueperson →](ikke-binr-og-regnbueperson.qmd)
+[Les artikkelen →](god-nok.qmd){.artikkel-knapp}
+:::
+
+::: {.artikkel-kort}
+[Ikke-binær og regnbueperson](ikke-binr-og-regnbueperson.qmd){.artikkel-tittel}
 
 En hurra-artikkel om å leve utenfor tradisjonelle kjønnsbokser, det gratis tilbudet hos Regnbuetelefonen, og hvorfor ulikheter bringer farger inn i livet.
 
-## [Godt lest →](godt-lest.qmd)
+[Les artikkelen →](ikke-binr-og-regnbueperson.qmd){.artikkel-knapp}
+:::
+
+::: {.artikkel-kort}
+[Godt lest](godt-lest.qmd){.artikkel-tittel}
 
 Fem bøker som forandret hvordan jeg forstår hjernen, vanene, selvmedfølelse og frihet – de fleste kan lånes helt gratis på biblioteket.
+
+[Les artikkelen →](godt-lest.qmd){.artikkel-knapp}
+:::
+
+:::
+
+---
 
 Vil du lese videre? Ta en titt på [Forstå hjernen](forstaa-hjernen.qmd), [Verktøy](verktoey.qmd), eller gå tilbake til [Forsiden](index.qmd).

@@ -1,7 +1,12 @@
 ---
 title: "Hjem"
+description: "Operativsystem PDA – min måte å hacke mitt eget system og min egen hjerne som en voksen person med PDA, autisme, ADHD, RSD og DID. Verktøy, refleksjoner og håp uten skam."
 date: "2026-07-21"
+image: images/ospda-forside.jpg
+image-alt: "Koselig soloppgangsrom med buevinduer ut mot en gyllen soloppgang over myke åser, trebord med åpen notatbok, kompass og dampende tekopp, og fine gylne lysstrømmer i luften."
 ---
+
+![](images/ospda-forside.jpg){fig-alt="Koselig soloppgangsrom med buevinduer ut mot en gyllen soloppgang over myke åser, trebord med åpen notatbok, kompass og dampende tekopp, og fine gylne lysstrømmer som svever gjennom rommet." width="100%"}
 
 ## Velkommen hit!
 
@@ -11,56 +16,142 @@ Når jeg tenker på min egen hjerne som et operativsystem, forsvinner all skam. 
 
 Jeg kan ikke si hvorvidt disse teknikkene virker for andre. Men kanskje noen finner inspirasjon til å komme opp med sine egne hacks. Jeg er ingeniør i eget liv gjennom prøving og feiling, og kanskje det kan inspirere andre.
 
+---
+
 ## Start her – velg døren som passer deg i dag
 
 Denne siden har etter hvert blitt ganske stor, men det finnes ingen riktig rekkefølge her. Du trenger ikke lese alt, og du trenger ikke engang lese ferdig en artikkel hvis du blir sliten. Ta med deg det som gir deg litt mer energi eller gjenkjennelse – og la resten ligge.
 
-## Står du midt i mørket, eller er du helt tom for energi akkurat nå?
+::: {.doer-kort-grid}
 
-Start rolig og uten krav. I [Håp](hap.qmd) skriver jeg om hvordan andre bar håpet for meg i årevis da jeg ikke klarte å tenke én time frem i tid. I [Tilbakefall og MVG (Minimum Viable Gain)](tilbakefall-og-mvg.qmd) kan du lese om hvorfor det ikke er fallene som ødelegger fremgangen – og hvorfor bittesmå steg teller. Hvis du kjenner på mye uro eller selvkritikk, kan du også titte på [Å lære å trøste seg selv](a-lre-a-trste-seg-selv.qmd) eller [Jeg er god nok akkurat som jeg er](god-nok.qmd). Jeg har også skrevet [Å bli sett](aa-bli-sett.qmd), om hvordan jeg først ble sett i voksen alder.
+::: {.doer-kort}
+[Lav energi · Ingen krav]{.doer-tag}
 
-Du kan også lese om hvordan jeg fikk god søvn i [Søvn](soevn.qmd) og hvordan jeg fikk gratis musikkterapi gjennom aktivitetshuset i kommunen i [Musikkterapi](musikkterapi.qmd).
+[Står du midt i mørket, eller er du helt tom for energi akkurat nå?]{.doer-tittel}
 
-Hvis du vil lese om hvordan man kan gjenkjenne om man er i et dårlig forhold kan man lese [Dårlige forhold](daarlige-forhold.qmd).
+Start helt rolig. Her finner du tekster om håp når du ikke klarer å se fremover, hvorfor bittesmå steg teller, selvtrøst, søvn, musikkterapi og hvordan man gjenkjenner dårlige forhold.
 
-## Vil du forstå PDA, krav eller en hjerne som ikke føles A4?
+::: {.doer-lenker}
+[Håp](hap.qmd)
+[Tilbakefall og MVG](tilbakefall-og-mvg.qmd)
+[Å lære å trøste seg selv](a-lre-a-trste-seg-selv.qmd)
+[Jeg er god nok](god-nok.qmd)
+[Å bli sett](aa-bli-sett.qmd)
+[Søvn](soevn.qmd)
+[Musikkterapi](musikkterapi.qmd)
+[Dårlige forhold](daarlige-forhold.qmd)
+:::
+:::
 
-Et fint sted å begynne er den gratis, lettleste boka jeg har oversatt, [Den trygge sirkelen](den-trygge-sirkelen.qmd) – den ga meg et helt nytt språk for nervesystemet mitt og er fin også for mennesker uten PDA. Deretter kan du lese [Krav](krav.qmd) om hvorfor personlige forventninger kan slå av en bryter i kroppen, [Trass eller utholdenhet](trass-eller-utholdenhet.qmd) om styrken i å ikke gi opp, og [Hukommelse og mestring](hukommelse-og-mestring.qmd) (eller [Hva spiste jeg til frokost?](hva-spiste-jeg-til-frokost.qmd)) hvis du noen gang har vært redd for at hjernen din er ødelagt.
+::: {.doer-kort}
+[Forståelse · Nervesystem]{.doer-tag}
 
-Du kan også lese om et fenomen hvor jo mindre man vet om et tema, jo mer skråsikker er man i [Dunning-Kruger-effekten](dunning-kruger-effekten.qmd). Eller hvordan det er å leve med [Ansiktsblindhet og afantasi](ansiktsblindhet-og-afantasi.qmd).
+[Vil du forstå PDA, krav eller en hjerne som ikke føles A4?]{.doer-tittel}
 
-Jeg har også skrevet om hvordan det er å leve et rolig liv med [DID (Dissosiativ identitetsforstyrrelse)](aa-leve-med-did.qmd) og hvordan det er å ha [RSD (Rejection Sensitive Disorder)](rsd.qmd).
+Et fint sted å begynne er den gratis, lettleste boka jeg har oversatt – og videre til tekster om krav, utholdenhet, hukommelse, afantasi, Dunning-Kruger, DID og RSD.
 
-## Vil du rett på de konkrete verktøyene og hackene mine?
+::: {.doer-lenker}
+[Den trygge sirkelen](den-trygge-sirkelen.qmd)
+[Krav](krav.qmd)
+[Trass eller utholdenhet](trass-eller-utholdenhet.qmd)
+[Hukommelse og mestring](hukommelse-og-mestring.qmd)
+[Hva spiste jeg til frokost?](hva-spiste-jeg-til-frokost.qmd)
+[Dunning-Kruger-effekten](dunning-kruger-effekten.qmd)
+[Ansiktsblindhet og afantasi](ansiktsblindhet-og-afantasi.qmd)
+[DID](aa-leve-med-did.qmd)
+[RSD](rsd.qmd)
+:::
+:::
 
-Hopp rett inn i [Operativsystem 2.0](operativsystemet.qmd), der jeg har samlet de tolv modulene jeg bruker i hverdagen – fra «Gi 1 og gå videre» til kriseplanen min. Du finner også konkrete knep i [Jeg vil aldri mer… følelsesregulering](foelelsesregulering.qmd), [Hvordan jeg lærte å være her og nå](her-og-naa.qmd), [Hack mot gruing](hack-mot-gruing.qmd), [Verktøy mot prokrastinering](prokrastinering.qmd) og [Hvordan jeg bruker KI til å forske på meg selv](bruke-ki-til-aa-forske-paa-meg-selv.qmd).
+::: {.doer-kort}
+[Konkrete grep · Hacks]{.doer-tag}
 
-## Har du vært lenge i psykiatrien, følt deg misforstått eller isolert?
+[Vil du rett på de konkrete verktøyene og hackene mine?]{.doer-tittel}
 
-Da er du slett ikke alene. Du kan begynne med [Min historie](min-historie.qmd) og [Hvordan bryte ut av pasientrollen](bryte-ut-av-pasientrollen.qmd) for å se at en bekmørk situasjon faktisk kan snu. I [Veien ut av isolasjon](min-vei.qmd) deler jeg de konkrete, små grepene som tok meg tilbake til verden, og i [Å få en stemme](aa-faa-en-stemme.qmd) skriver jeg om hvordan skriving gradvis ga meg et språk for meg selv. I [Autistisk glede](autistisk-glede.qmd) skriver jeg hvordan gleden min i mange år ble misforstått.
+Hopp rett inn i de tolv modulene jeg bruker i hverdagen – fra «Gi 1 og gå videre» og kriseplanen min til følelsesregulering, her-og-nå, gruing, prokrastinering og KI som forskningsverktøy.
 
-## Har du overskudd og lyst på påfyll av glede, grenser og livskraft?
+::: {.doer-lenker}
+[Operativsystem 2.0](operativsystemet.qmd)
+[Følelsesregulering](foelelsesregulering.qmd)
+[Å være her og nå](her-og-naa.qmd)
+[Hack mot gruing](hack-mot-gruing.qmd)
+[Mot prokrastinering](prokrastinering.qmd)
+[KI til selvforskning](bruke-ki-til-aa-forske-paa-meg-selv.qmd)
+:::
+:::
 
-Ta en titt på [Hvordan jeg dyrker det gode](a-dyrke-det-gode.qmd), [Livsreiser og grenser](livsreiser-og-grenser.qmd), [Ikke-binær og regnbueperson](ikke-binr-og-regnbueperson.qmd) eller boktipsene mine under [Godt lest](godt-lest.qmd).
+::: {.doer-kort}
+[Gjenkjennelse · Veien ut]{.doer-tag}
 
-## Er du behandler, fagperson eller pårørende som vil forstå bedre fra innsiden?
+[Har du vært lenge i psykiatrien, følt deg misforstått eller isolert?]{.doer-tittel}
 
-Velkommen hit! Hvis du bare skal lese noen tekster for å få et raskt innblikk i hvordan et kravfølsomt nervesystem og langvarig tilfriskning oppleves innenfra, anbefaler jeg å starte med [Autistisk glede](autistisk-glede.qmd), [Eksperten](eksperten.qmd), [Krav](krav.qmd), [Å få en stemme](aa-faa-en-stemme.qmd), [Tillit](tillit.qmd), [Å bli sett](aa-bli-sett.qmd) og [Jeg vil aldri mer… følelsesregulering](foelelsesregulering.qmd), [Dunning-Kruger-effekten](dunning-kruger-effekten.qmd) eller [Ansiktsblindhet og afantasi](ansiktsblindhet-og-afantasi.qmd), [Did (Dissosiativ identitetsforstyrrelse)](aa-leve-med-did.qmd), [RSD (Rejection Sensitive Disorder)](rsd.qmd) eller [Forsvarsmessig avstandstaking](forsvarsmessig-avstandstaking.qmd).
+Da er du slett ikke alene. Her deler jeg hvordan en bekmørk situasjon faktisk kan snu – gjennom små grep ut av pasientrollen og isolasjon, til å finne stemmen og gleden sin igjen.
 
-Denne siden er for voksne med PDA, autisme, ADHD, RSD eller Did. Uavhengig av om disse definisjonene står som offisielle diagnoser i en journal eller ikke, beskriver de en høyst reell måte å oppleve verden på . For meg er dette beskrivelser av min nevrologi.
+::: {.doer-lenker}
+[Min historie](min-historie.qmd)
+[Bryte ut av pasientrollen](bryte-ut-av-pasientrollen.qmd)
+[Veien ut av isolasjon](min-vei.qmd)
+[Å få en stemme](aa-faa-en-stemme.qmd)
+[Autistisk glede](autistisk-glede.qmd)
+:::
+:::
 
-Jeg tror at ospda kan være veldig nyttig også for andre mennesker. Det har blitt en slags bruksanvisning for å bygge opp et helt menneske fra bunnen i voksen alder. Veldig mye her tror jeg er generelt for veldig mange mennesker.
+::: {.doer-kort}
+[Overskudd · Påfyll]{.doer-tag}
 
-Jeg viser hvordan jeg hacker mitt  nevrodivergente nervesystem gjennom selvregulering, å trøste meg selv og eksponeringstrening.
+[Har du overskudd og lyst på påfyll av glede, grenser og livskraft?]{.doer-tittel}
 
-Jeg bruker ikke selv definisjonen Patologisk Kravunnvikelse (Pathological Demand Avoidance). Jeg bruker heller Massivt Driv for Autonomi. Jeg tror og håper at denne siden er nyttig også for de uten PDA. Andre som vil lære hvordan å forstå seg selv uten skam eller lese om hvordan det er å leve med disse superkreftene er også selvfølgelig hjertelig velkommen.
+Når batteriet har litt ekstra plass: tekster om å dyrke det gode i hverdagen, sunne grenser, regnbuestolthet og bøkene som forandret hvordan jeg forstår meg selv.
 
-Folk som lever livet sitt på autopilot vet kanskje ikke at noen mennesker bokstavelig talt må bygge sine egne nervebaner. Kanskje denne siden også kan bidra med litt forståelse rundt det. For mye av jobben skjer i det skjulte, det er usynlig for folk flest.
+::: {.doer-lenker}
+[Hvordan jeg dyrker det gode](a-dyrke-det-gode.qmd)
+[Livsreiser og grenser](livsreiser-og-grenser.qmd)
+[Ikke-binær og regnbueperson](ikke-binr-og-regnbueperson.qmd)
+[Godt lest](godt-lest.qmd)
+:::
+:::
 
-Jeg er ikke profesjonell og ingenting her er medisinske råd. Dette er bare min måte å fungere på i hverdagen. Bruk siden akkurat som du vil.
+::: {.doer-kort}
+[Fagfolk & pårørende]{.doer-tag}
 
-Hvis jeg kan gi en person en spire av håp eller litt inspirasjon så er det verdt det for meg å lage ospda.
+[Er du behandler, fagperson eller pårørende som vil forstå fra innsiden?]{.doer-tittel}
 
-Denne siden er ikke en erstatning for terapi eller medisinsk oppfølging. Dette er et supplement - min personlige verktøykasse for hverdagen, for jobben må gjøres mellom avtalene.
+Velkommen hit! Disse tekstene gir et ærlig innblikk i hvordan et kravfølsomt nervesystem, tillit, relasjoner og langvarig tilfriskning oppleves innenfra.
 
-Operativsystem PDA
+::: {.doer-lenker}
+[Autistisk glede](autistisk-glede.qmd)
+[Eksperten](eksperten.qmd)
+[Krav](krav.qmd)
+[Å få en stemme](aa-faa-en-stemme.qmd)
+[Tillit](tillit.qmd)
+[Å bli sett](aa-bli-sett.qmd)
+[Følelsesregulering](foelelsesregulering.qmd)
+[Dunning-Kruger](dunning-kruger-effekten.qmd)
+[Ansiktsblindhet og afantasi](ansiktsblindhet-og-afantasi.qmd)
+[DID](aa-leve-med-did.qmd)
+[RSD](rsd.qmd)
+[Forsvarsmessig avstandstaking](forsvarsmessig-avstandstaking.qmd)
+:::
+:::
+
+:::
+
+---
+
+## Hvem denne siden er for
+
+Denne siden er for voksne med PDA, autisme, ADHD, RSD eller DID. Uavhengig av om disse definisjonene står som offisielle diagnoser i en journal eller ikke, beskriver de en høyst reell måte å oppleve verden på. For meg er dette beskrivelser av min nevrologi.
+
+Jeg tror at Operativsystem PDA kan være veldig nyttig også for andre mennesker. Det har blitt en slags bruksanvisning for å bygge opp et helt menneske fra bunnen i voksen alder. Veldig mye her tror jeg er generelt for veldig mange mennesker.
+
+Jeg viser hvordan jeg hacker mitt nevrodivergente nervesystem gjennom selvregulering, å trøste meg selv og eksponeringstrening.
+
+Jeg bruker ikke selv definisjonen *Patologisk Kravunnvikelse* (*Pathological Demand Avoidance*). Jeg bruker heller **Massivt Driv for Autonomi**. Jeg tror og håper at denne siden er nyttig også for de uten PDA. Andre som vil lære hvordan å forstå seg selv uten skam, eller lese om hvordan det er å leve med disse superkreftene, er også selvfølgelig hjertelig velkommen.
+
+Folk som lever livet sitt på autopilot vet kanskje ikke at noen mennesker bokstavelig talt må bygge sine egne nervebaner. Kanskje denne siden også kan bidra med litt forståelse rundt det. For mye av jobben skjer i det skjulte – det er usynlig for folk flest.
+
+::: {.callout-note appearance="simple"}
+**En liten avklaring:** Jeg er ikke profesjonell, og ingenting her er medisinske råd. Dette er bare min måte å fungere på i hverdagen – bruk siden akkurat som du vil. Hvis jeg kan gi én person en spire av håp eller litt inspirasjon, så er det verdt det for meg å lage Operativsystem PDA.
+
+Denne siden er ikke en erstatning for terapi eller medisinsk oppfølging. Dette er et supplement – min personlige verktøykasse for hverdagen, for jobben må gjøres mellom avtalene.
+:::
