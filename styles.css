@@ -812,3 +812,45 @@ body.quarto-dark .artikkel-kort:hover a.artikkel-knapp {
     gap: 1rem;
   }
 }
+
+/* === FINPUSS: BRØDSMULESTI & DISKRET RULLELINJE I SIDEBARENE === */
+body.quarto-dark .quarto-page-breadcrumbs .breadcrumb {
+  background-color: rgba(255, 186, 128, 0.08) !important;
+  border: 1px solid rgba(255, 186, 128, 0.18);
+  border-radius: 10px;
+  padding: 0.42rem 0.9rem;
+}
+
+body.quarto-dark .quarto-page-breadcrumbs .breadcrumb-item,
+body.quarto-dark .quarto-page-breadcrumbs .breadcrumb-item.active {
+  color: #DEC8EE !important;
+}
+
+body.quarto-dark .quarto-page-breadcrumbs .breadcrumb-item + .breadcrumb-item::before {
+  color: #FFB67A !important;
+}
+
+body.quarto-light .quarto-page-breadcrumbs .breadcrumb {
+  background-color: rgba(154, 86, 206, 0.07) !important;
+  border: 1px solid rgba(154, 86, 206, 0.18);
+  border-radius: 10px;
+  padding: 0.42rem 0.9rem;
+}
+
+body.quarto-light .quarto-page-breadcrumbs .breadcrumb-item,
+body.quarto-light .quarto-page-breadcrumbs .breadcrumb-item.active {
+  color: #553B6E !important;
+}
+
+/* Myk, diskret rullelinje inne i sidebarene så den ikke lyser hvitt i mørk modus */
+body.quarto-dark #quarto-sidebar,
+body.quarto-dark #quarto-margin-sidebar {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 186, 128, 0.35) transparent;
+}
+
+body.quarto-light #quarto-sidebar,
+body.quarto-light #quarto-margin-sidebar {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(154, 86, 206, 0.32) transparent;
+}
